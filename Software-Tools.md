@@ -9,6 +9,14 @@
 Used in Linked Canvas
 * [GraphDB: Developers Portal - Documentation, Support](http://graphdb.ontotext.com/)
 
+## Natural Language Processing
+### Natural Language Toolkit (NLTK)
+* [NLTK Book](http://www.nltk.org/book/)
+* [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
+
+### scikit-learn
+* [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+
 ## Querying
 ### Apache Solr
 Indexing for more forgiving search term capabilities; used in Linked Canvas
