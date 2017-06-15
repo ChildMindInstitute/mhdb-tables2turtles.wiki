@@ -8,7 +8,7 @@
 ### How do we control for question wording and question ordering in an adaptive questionnaire?
 * Do we have ways of measuring the ways and degree to which any question is flawed?
 
-### How do we determine and document the intent of each question, taken from an existing questionnaire or generated?
+### How do we determine and document the intent of each question, taken from an existing questionnaire or generated? How to we validate?
 * Compare intent to objectively determined best indicators from diagnostic data, predicted / actual
 * Assess various kinds of question goodness: validity, value, reliability
 
