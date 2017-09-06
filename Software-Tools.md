@@ -4,6 +4,10 @@
 * [protégé [homepage]](http://protege.stanford.edu/)
 
 # Tools to Explore
+## Curation
+### Awesome
+* [The awesome manifesto](https://github.com/sindresorhus/awesome/blob/master/awesome.md) (curated lists)
+
 ## Multi-purpose
 ### GraphDB
 Used in Linked Canvas
