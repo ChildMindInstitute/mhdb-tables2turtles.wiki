@@ -13,8 +13,8 @@
 ### Disorder
 [The term 'disorder' is used throughout the classification, so as to avoid even greater problems inherent in the use of terms such as 'disease' and 'illness'. 'Disorder' is not an exact term, but it is used here to imply the existence of a clinically recognizable set of symptoms or behaviour associated in most cases with distress and with interference with personal functions. Social deviance or conflict alone, without personal dysfunction, should not be included in mental disorder as defined here. \[from: The ICD-10 Classification of Mental and Behavioural Disorders Clinical descriptions and diagnostic guidelines\]](http://www.who.int/classifications/icd/en/bluebook.pdf)
 ### Disorder Severity
-Subclass of intensity.
-### Intensity
+Subclass of [Intensity](#Intensity).
+### <a name="Intensity"></a>Intensity
 [A quality inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force.](http://www.ontobee.org/ontology/PATO?iri=http://purl.obolibrary.org/obo/PATO_0000049)
 ### Medical Condition
 [Any condition of the human body that affects the normal functioning of a person, whether physically or mentally. Includes diseases, injuries, disabilities, disorders, syndromes, etc.](http://health-lifesci.schema.org/MedicalCondition)
