@@ -10,7 +10,9 @@
 
 ## Multi-purpose
 ### GraphDB
-* [Preview mhdb so far](http://54.91.132.80:7200)
+* [Preview mhdb so far](http://54.210.58.138:7200)
+  - [an example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
+
 Used in Linked Canvas
 * [GraphDB: Developers Portal - Documentation, Support](http://graphdb.ontotext.com/)
 
