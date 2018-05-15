@@ -3,6 +3,8 @@
 [linked data links (Google Doc)](https://docs.google.com/document/d/1XJ-u4_kA_RGQq1otY7sFuw-ILWyzwchT8AB9-0dKzwk)
 ### learn
 
+[EUCLID: EdUcational Curriculum for the usage of LInked Data](http://www.euclid-project.eu/index.html)
+
 [Linked Data Patterns](http://patterns.dataincubator.org/book/)
 
 [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/#htoc10)
