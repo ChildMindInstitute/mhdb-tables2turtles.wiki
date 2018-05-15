@@ -1,5 +1,12 @@
 # Tools We're Using
 ## Multi-purpose
+### GraphDB
+* [Preview mhdb so far](http://54.210.58.138:7200)
+  - [an example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
+
+Used in Linked Canvas
+* [GraphDB: Developers Portal - Documentation, Support](http://graphdb.ontotext.com/)
+
 ### Protégé
 * [protégé [homepage]](http://protege.stanford.edu/)
 
@@ -9,12 +16,10 @@
 * [The awesome manifesto](https://github.com/sindresorhus/awesome/blob/master/awesome.md) (curated lists)
 
 ## Multi-purpose
-### GraphDB
-* [Preview mhdb so far](http://54.210.58.138:7200)
-  - [an example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
-
-Used in Linked Canvas
-* [GraphDB: Developers Portal - Documentation, Support](http://graphdb.ontotext.com/)
+### ResearchSpace
+Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
+* [ResearchSpace](https://public.researchspace.org/resource/Start)
+* [on GitHub](https://github.com/researchspace/researchspace)
 
 ## Natural Language Processing
 ### Natural Language Toolkit (NLTK)
