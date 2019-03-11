@@ -29,15 +29,6 @@ Generally speaking, skos:Concepts are definitional abstract concepts whereas rdf
 - [Using OWL and SKOS](https://www.w3.org/2006/07/SWD/SKOS/skos-and-owl/master.html)
 - [Ontologies, thesauri, and SKOS](http://baskauf.blogspot.com/2016/03/ontologies-thesauri-and-skos.html)
 
-### SPARQL examples
-- [SPARQL cheat sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
-- See the last example in the [Bio2RDF query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
-
-### Vertex-centric indices and graph analysis
-- [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
-- [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
-- Graph analysis -- “[Use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
-
 ### RDF vs. property graphs
 - [Quora discussion](https://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 - [Answer in Stackoverflow](http://stackoverflow.com/questions/30166007/graph-databases-vs-triple-stores-when-to-use-which)
