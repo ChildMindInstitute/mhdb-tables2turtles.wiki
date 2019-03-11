@@ -93,6 +93,14 @@
 
 [URIBurner](http://linkeddata.uriburner.com/)
 
+### vertex-centric indices and graph analysis
+
+[Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
+
+[Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
+
+Graph analysis -- “[Use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
+
 ### ProbProg
 
 [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
