@@ -42,27 +42,28 @@ Generally speaking, skos:Concepts are definitional abstract concepts whereas rdf
 - [Quora discussion](https://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 - [Answer in Stackoverflow](http://stackoverflow.com/questions/30166007/graph-databases-vs-triple-stores-when-to-use-which)
 
-### “Limitations of SPARQL” - [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html)
+#### “Limitations of SPARQL” - [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html)
 
-#### Support of Negation
-Because of the “Open World” assumption, SPARQL doesn’t support “negation” well, this means expressing "negation" in SPARQL is not easy.
-- Find all persons who is Bob’s friends but doesn’t know Java
-- Find all persons who know Bob but doesn't know Alice
+##### Support of Negation
+> Because of the “Open World” assumption, SPARQL doesn’t support “negation” well, this means expressing "negation" in SPARQL is not easy.
+> - Find all persons who is Bob’s friends but doesn’t know Java
+> - Find all persons who know Bob but doesn't know Alice
 
 Rebuttal 1: Negation is expressed in [multiple forms in sparql](https://www.w3.org/TR/sparql11-query/#negation)
 
 Rebuttal 2 (@shnizzedy): Depending on the use case, this type of grammar can be more accurate, i.e., "Find all persons who are Bob's friends but we don't know if they know Java" or "Find all persons who know Bob but we don't know if they know Alice" rather than assuming that anything not articulated is untrue.
 
-#### Support of path expression?
+##### Support of path expression?
 In SPARQL, expressing a variable length path is not easy.
 - Find all posts written by Bob’s direct and indirect friends (everyone reachable from Bob)
 
 Rebuttal: Expressing variable length paths just requires a [plus sign](https://books.google.com/books?id=j2kXeNeZ00YC&pg=PA66&lpg=PA66&dq=sparql+plus+sign&source=bl&ots=-G3GdgjcRm&sig=NbHmqp_0UQD7X0UjoMFGm0cTSHk&hl=en&sa=X&ved=0ahUKEwiR6KvKvenTAhUDSyYKHXbgDX8Q6AEIRzAE#v=onepage&q=sparql%20plus%20sign&f=false)
 
-#### Predicates cannot have properties?
-This may be a RDF limitation that SPARQL inherits. Since RDF represents everything in Triples. It is easy to implement properties of a Node using extra Triples, but it is very difficult to implement properties in Edges.
-In SPARQL, there is no way to attaching a property to a “predicate”.
-- Bob knows Peter for 5 years
+##### Predicates cannot have properties?
+
+> This may be a RDF limitation that SPARQL inherits. Since RDF represents everything in Triples. It is easy to implement properties of a Node using extra Triples, but it is very difficult to implement properties in Edges.
+> In SPARQL, there is no way to attaching a property to a “predicate”.
+> - Bob knows Peter for 5 years
 
 Rebuttal: Qualified relations (to apply properties to predicates)
 - [Description](https://supportcenter.cambridgesemantics.com/semantic-university/modeling-design-patterns)
