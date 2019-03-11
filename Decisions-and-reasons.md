@@ -28,3 +28,56 @@ Generally speaking, skos:Concepts are definitional abstract concepts whereas rdf
 #### See Also
 - [Using OWL and SKOS](https://www.w3.org/2006/07/SWD/SKOS/skos-and-owl/master.html)
 - [Ontologies, thesauri, and SKOS](http://baskauf.blogspot.com/2016/03/ontologies-thesauri-and-skos.html)
+
+### SPARQL examples
+- [SPARQL cheat sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
+- See the last example in the [Bio2RDF query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
+
+### Vertex-centric indices and graph analysis
+- [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
+- [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
+- Graph analysis -- “[Use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
+
+### RDF vs. property graphs
+- [Quora discussion](https://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
+- [Answer in Stackoverflow](http://stackoverflow.com/questions/30166007/graph-databases-vs-triple-stores-when-to-use-which)
+
+### “Limitations of SPARQL” - [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html)
+
+#### Support of Negation
+Because of the “Open World” assumption, SPARQL doesn’t support “negation” well, this means expressing "negation" in SPARQL is not easy.
+- Find all persons who is Bob’s friends but doesn’t know Java
+- Find all persons who know Bob but doesn't know Alice
+
+Rebuttal 1: Negation is expressed in [multiple forms in sparql](https://www.w3.org/TR/sparql11-query/#negation)
+
+Rebuttal 2 (@shnizzedy): Depending on the use case, this type of grammar can be more accurate, i.e., "Find all persons who are Bob's friends but we don't know if they know Java" or "Find all persons who know Bob but we don't know if they know Alice" rather than assuming that anything not articulated is untrue.
+
+#### Support of path expression?
+In SPARQL, expressing a variable length path is not easy.
+- Find all posts written by Bob’s direct and indirect friends (everyone reachable from Bob)
+
+Rebuttal: Expressing variable length paths just requires a [plus sign](https://books.google.com/books?id=j2kXeNeZ00YC&pg=PA66&lpg=PA66&dq=sparql+plus+sign&source=bl&ots=-G3GdgjcRm&sig=NbHmqp_0UQD7X0UjoMFGm0cTSHk&hl=en&sa=X&ved=0ahUKEwiR6KvKvenTAhUDSyYKHXbgDX8Q6AEIRzAE#v=onepage&q=sparql%20plus%20sign&f=false)
+
+#### Predicates cannot have properties?
+This may be a RDF limitation that SPARQL inherits. Since RDF represents everything in Triples. It is easy to implement properties of a Node using extra Triples, but it is very difficult to implement properties in Edges.
+In SPARQL, there is no way to attaching a property to a “predicate”.
+- Bob knows Peter for 5 years
+
+Rebuttal: Qualified relations (to apply properties to predicates)
+- [Description](https://supportcenter.cambridgesemantics.com/semantic-university/modeling-design-patterns)
+- [Examples[(http://patterns.dataincubator.org/book/qualified-relation.html) including [N-ary relations](http://patterns.dataincubator.org/book/nary-relation.html)
+- [Diagrams](https://github.com/w3c-social/social-vocab/wiki/Verbs---owl:Class-vs.-rdf:Property)
+- [RDF reification and “Reification Done Right”](https://wiki.blazegraph.com/wiki/index.php/Reification_Done_Right)
+
+#### RDF inference rule?
+Inference rules are built around RDFS and OWL which is focusing mainly on type and set relationships and is implemented using a Rule: (conditions => derived triple) expression. But it is not easy to express a derived triples whose object’s value is an expression of existing triples.
+- Family income is the sum of all individual member’s income
+
+Question: I assume you could write a sparql query with CONSTRUCT and SUM to create an rdf triple that computes this for a given set of triples, but doesn't this statement seem like something that should go in an ontology?
+
+#### Support of fuzzy matches with ranked results?
+SPARQL is based on a boolean query model which is designed for exact match. Express a fuzzy match with ranked result is very difficult.
+- Find the top 20 posts that is “similar” to this post ranked by degree of similarity (let's say similarity is measured by the number of common tags that the 2 posts share)
+
+Question: Wouldn't this be a sparql query that performs a LIMIT on a SORT of the intersection of tags for all posts with the given post?
