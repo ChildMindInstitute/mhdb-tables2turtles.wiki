@@ -54,8 +54,8 @@ Rebuttal 1: Negation is expressed in [multiple forms in sparql](https://www.w3.o
 Rebuttal 2 (@shnizzedy): Depending on the use case, this type of grammar can be more accurate, i.e., "Find all persons who are Bob's friends but we don't know if they know Java" or "Find all persons who know Bob but we don't know if they know Alice" rather than assuming that anything not articulated is untrue.
 
 ##### Support of path expression?
-In SPARQL, expressing a variable length path is not easy.
-- Find all posts written by Bob’s direct and indirect friends (everyone reachable from Bob)
+> In SPARQL, expressing a variable length path is not easy.
+> - Find all posts written by Bob’s direct and indirect friends (everyone reachable from Bob)
 
 Rebuttal: Expressing variable length paths just requires a [plus sign](https://books.google.com/books?id=j2kXeNeZ00YC&pg=PA66&lpg=PA66&dq=sparql+plus+sign&source=bl&ots=-G3GdgjcRm&sig=NbHmqp_0UQD7X0UjoMFGm0cTSHk&hl=en&sa=X&ved=0ahUKEwiR6KvKvenTAhUDSyYKHXbgDX8Q6AEIRzAE#v=onepage&q=sparql%20plus%20sign&f=false)
 
@@ -72,13 +72,13 @@ Rebuttal: Qualified relations (to apply properties to predicates)
 - [RDF reification and “Reification Done Right”](https://wiki.blazegraph.com/wiki/index.php/Reification_Done_Right)
 
 #### RDF inference rule?
-Inference rules are built around RDFS and OWL which is focusing mainly on type and set relationships and is implemented using a Rule: (conditions => derived triple) expression. But it is not easy to express a derived triples whose object’s value is an expression of existing triples.
-- Family income is the sum of all individual member’s income
+> Inference rules are built around RDFS and OWL which is focusing mainly on type and set relationships and is implemented using a Rule: (conditions => derived triple) expression. But it is not easy to express a derived triples whose object’s value is an expression of existing triples.
+> - Family income is the sum of all individual member’s income
 
 Question: I assume you could write a sparql query with CONSTRUCT and SUM to create an rdf triple that computes this for a given set of triples, but doesn't this statement seem like something that should go in an ontology?
 
 #### Support of fuzzy matches with ranked results?
-SPARQL is based on a boolean query model which is designed for exact match. Express a fuzzy match with ranked result is very difficult.
-- Find the top 20 posts that is “similar” to this post ranked by degree of similarity (let's say similarity is measured by the number of common tags that the 2 posts share)
+> SPARQL is based on a boolean query model which is designed for exact match. Express a fuzzy match with ranked result is very difficult.
+> - Find the top 20 posts that is “similar” to this post ranked by degree of similarity (let's say similarity is measured by the number of common tags that the 2 posts share)
 
 Question: Wouldn't this be a sparql query that performs a LIMIT on a SORT of the intersection of tags for all posts with the given post?
