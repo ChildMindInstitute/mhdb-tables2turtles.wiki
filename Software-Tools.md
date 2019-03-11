@@ -1,19 +1,12 @@
 # Tools We're Using
 ## Multi-purpose
-### GraphDB
-* [Preview mhdb so far](http://54.210.58.138:7200)
-  - [an example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
+### [GraphDB](http://graphdb.ontotext.com/)
+  - [Preview mhdb so far](http://54.210.58.138:7200)
+  - [Example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
 
-Used in Linked Canvas
-* [GraphDB: Developers Portal - Documentation, Support](http://graphdb.ontotext.com/)
-
-### Protégé
-* [protégé [homepage]](http://protege.stanford.edu/)
+### [Protégé](http://protege.stanford.edu/)
 
 # Tools to Explore
-## Curation
-### Awesome
-* [The awesome manifesto](https://github.com/sindresorhus/awesome/blob/master/awesome.md) (curated lists)
 
 ## Multi-purpose
 ### ResearchSpace
@@ -39,3 +32,6 @@ Indexing for more forgiving search term capabilities; used in Linked Canvas
 Pan, zoom, highlight images; natively cooperates with LoD; used in Linked Canvas
 * [Home — IIIF | International Image Interoperability Framework](http://iiif.io/)
 
+## Curation
+### Awesome
+* [The awesome manifesto](https://github.com/sindresorhus/awesome/blob/master/awesome.md) (curated lists)
