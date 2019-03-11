@@ -22,13 +22,14 @@ We are amassing thousands of mental health questions from established questionna
   - As people fill out the adaptive questionnaire (patients, Healthy Brain Network participants, or online users), the corresponding norms could be updated, and dynamically generated to represent a population similar to future respondents.
 
 ### 2. Build an online mental health recommendation resource
-Someone visiting the online resource could take the adaptive questionnaire above (traverse a graph of potential responses) and be directed to relevant specialists, referral programs, community initiatives, support groups, links, publications, or technologies.
+Someone visiting the online resource could take the adaptive questionnaire (#1) and be directed to relevant specialists, referral programs, community initiatives, support groups, links, publications, or technologies.
 
 ### 3. Provide an online mental health researcher resource
 This use case is related to #2 above, but for researchers looking for relevant publications, collaborators, questionnaires, or technologies for their research.  Ideally, they could perform a query to see if there are any publications relating a disorder to the use of a technology, or to find people who are using a technology for probing a given symptom, etc.
 
-### 4. Discover new classifications of disorders and match individuals against these classes
-If someone were to take an adaptive questionnaire in #1, their pattern of responses should be matched against the patterns of responses of thousands of others to make predictions about outcomes for different therapies, including use of different technologies.
+### 4. Relate wearable device or app data to questionnaires or symptoms
+As we collect sensor/app data from patients or study participants, we can examine the relationship among these data and the individuals' responses to our questionnaire (#1).
 
-### 5. Relate wearable device or app data to questionnaires or symptoms
-As we collect sensor/app data from patients or study participants, we can try to infer the relationship among these data and the individuals' responses to our comprehensive questionnaire above.
+### 5. Discover new classifications of disorders and make predictions
+If someone were to take an adaptive questionnaire (#1), their pattern of responses should be matched against the patterns of responses of thousands of others to make predictions about outcomes for different therapies, including use of different technologies.
+
