@@ -1,0 +1,144 @@
+# Questions we will be able to ask the database
+  - Diagnoses (from the DSM-5)
+  - [Indicators (signs/symptoms/behaviors)](#indicators)	
+  - Dimensions (such as frequency)	
+  - [Sensors (or other technologies)](#sensors)	
+  - [Questions](#questions)	
+  - [Responses](#responses)	
+  - [Tasks (performance-based tasks or cognitive domains)](#tasks)	
+  - [Publications](#publications)
+
+### Indicators (signs/symptoms/behaviors)								
+  - Diagnoses	
+    - Which diagnoses have completely unique sets of indicators and which indicators occur only once?
+    - Which diagnoses share indicators and which indicators are shared across diagnoses?
+  - Indicators	
+    - Which symptoms map to which signs?
+    - Which signs and which symptoms map to which behaviors?
+  - Dimensions	
+    - Which dimensions are relevant to each indicator?						
+  - Sensors	 
+  - Questions	 
+  - Responses	 
+  - Tasks	
+    - How many symptoms map to cognitive domains?
+    - How many symptoms can be measured by cognitive tasks?
+  - Publications 
+	
+### Sensors (or other technologies)
+  - Diagnoses	
+    - Which disorders are defined by signs such that a diagnosis could be made on the basis of sensors?
+    - Does a given pattern of measurements predict a diagnosis?
+    - Which claims relate to products and diagnoses?
+  - Indicators	
+    - Which disorders are defined by signs such that a diagnosis could be made on the basis of sensors?
+    - Which signs map to sensor-based measures?
+    - How are sensor-based measures that are collected in HBN mapped to signs or symptoms?
+    - Which symptoms could be operationally measured by sensors?
+    - Which symptoms can only be operationalized by self-report?
+    - Which symptoms can only be inferred by a third party?
+    - Which relevant products can we find? 
+    - Which signs or symptoms are covered by products?
+    - Which claims relate to linking sensors and measures to behaviors, physical and mental states?
+  - Dimensions	
+    -  Which dimensions can be measured by which technologies?
+  - Sensors	 
+    -  What sensors are used by what technologies?
+    -  Which technologies use this sensor?
+    -  Which projects/technologies address this measure?
+    -  Which projects address/measure this mental state/physical state/behavior?
+    -  Which projects address this category?
+    -  What are common between these projects in terms of sensors, measures, categories?
+  - Questions	 
+  - Responses	 
+  - Tasks	
+    -  Which cognitive domains can be measured by technology?
+  - Publications 
+
+### Questions
+  - Diagnoses	
+    - Which questionnaires correspond with each disorder?
+    - Which questions correspond specifically to a given disorder?
+    - Which disorders share questionnaires?
+    - Which questionnaires share disorders?
+    - Which questionnaires are disorder-specific?
+    - Does answer-type predict diagnosis (instrumentation bias)?
+  - Indicators	
+    - Which DSM-5 symptoms do existing questionnaires cover?
+    - How much overlap in symptom coverage across questionnaires?
+  - Dimensions	
+    - What dimensions are covered by each question?
+    - What do questions that cover the same dimension have in common?
+  - Sensors	 
+    - What combinations of questions and sensors can provide different kinds of information about the same symptom or phenomenon?
+    - For which questions can a sensor provide more information?
+    - For which sensors can questions provide more information?
+    - Which questions could be operationally measured by sensors?
+    - Which questions can only be operationalized by self-report?
+    - Which questions can only be answered by a third party?
+    - Which projects use the same questions/questionnaires?
+  - Questions	 
+    - Which questions are similar to each other/grouped under the same category?
+    - Which questions have the same answer scale?
+  - Responses	 
+    - What are the pairwise correlations between answers and questions?		
+  - Tasks	
+  - Publications 
+
+### Answers
+  - Diagnoses	
+    - Does a given pattern of answers predict a diagnosis?
+    - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and diagnoses?
+    - Do demographic factors (age, sex, etc.) affect the correlation between responses and diagnoses?
+  - Indicators	
+    - How well do responses to questions about the same symptom correspond to one another?
+    - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and symptoms?
+    - Do demographic factors (age, sex, etc.) affect the correlation between responses and symptoms?
+  - Dimensions	
+    - If responses are given for more than one dimension, does dimension correlate with sensitivity and/or specificity of responses?
+  - Sensors	 
+    - Where sensors and questions attempt to measure the same information, how well do the measurements agree?	
+  - Questions	 
+    - What type of answers are in each questionnaire?			
+  - Responses	 
+  - Tasks	
+  - Publications 
+
+#### Tasks (performance-based tasks or cognitive domains)
+  - Diagnoses	
+    - Which cognitive tasks correspond to disorders?
+  - Indicators	
+  - Dimensions	
+  - Sensors	 
+    - Which cognitive tasks are digitized?
+  - Questions	 
+    - Which questionnaires have performance based measures (cognitive tasks)? 
+    - Which questions can be measured objectively using cognitive tasks?
+  - Responses	 
+  - Tasks	
+    - Which cognitive tasks belong to the same cognitive domain?
+    - Which versions of this task have been used? / How many assessments has this task featured in?
+    - Which cognitive tasks follow this mechanism?
+  - Publications 
+    - Which cognitive tasks have been used in research studies?
+    - Which cognitive tasks have been used in EMAs?
+
+### Publications		
+  - Diagnoses	
+  - Indicators	
+    - Which symptoms have been studied longitudinally?
+    - Which symptoms have been studied using EMAs?
+  - Dimensions	
+    - Has the effect of adding dimensions to questions in existing questionnaires been studied?
+    - Has the effect of adding dimensions to neutralized questions been studied?
+  - Sensors	 
+    - How many products are included in publications/have publications on them?
+  - Questions	 
+    - How have questions been generated in existing questionnaires?
+    - What is the sample size and demographics on which questionnaires have been tested?
+    - What statistical methods/analyses have been used to validate questionnaires?
+  - Responses	 
+  - Tasks	
+  - Publications 
+    - Which publications address the same sensors/measures/categories in the database?
+    - Which publications are linked to each other in the database (research publication cited by another project)
