@@ -35,8 +35,8 @@ If someone were to take an adaptive questionnaire (#1), their pattern of respons
 
 ## Some possible future extensions/integrations
 
-### [Mindlogger](https://matter.childmind.org/mindlogger.html): our data collection / survey platform
-### Ranking/rating technologies or projects
-### [Experiment Factory](https://expfactory.github.io/experiments/) integration
-### [Choose Your Own Adventure](https://github.com/ChildMindInstitute/mhdb/wiki/Text-based-adventure-games)
-### UX Personae
+  #### [Mindlogger](https://matter.childmind.org/mindlogger.html): our data collection / survey platform
+  #### Ranking/rating technologies or projects
+  #### [Experiment Factory](https://expfactory.github.io/experiments/) integration
+  #### [Choose Your Own Adventure](https://github.com/ChildMindInstitute/mhdb/wiki/Text-based-adventure-games)
+  #### UX Personae
