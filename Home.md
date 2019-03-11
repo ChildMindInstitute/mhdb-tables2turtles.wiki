@@ -33,9 +33,8 @@ As we collect sensor/app data from patients or study participants, we can examin
 ### 5. Discover new classifications of disorders and make predictions
 If someone were to take an adaptive questionnaire (#1), their pattern of responses should be matched against the patterns of responses of thousands of others to make predictions about outcomes for different therapies, including use of different technologies.
 
-## Future
+## Some possible future extensions/integrations
 
-### [M3Q](http://matter.childmind.org/m3q.html): adaptive questionnaire for research and referral
 ### [Mindlogger](https://matter.childmind.org/mindlogger.html): our data collection / survey platform
 ### Ranking/rating technologies or projects
 ### [Experiment Factory](https://expfactory.github.io/experiments/) integration
