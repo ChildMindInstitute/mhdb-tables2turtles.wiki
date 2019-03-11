@@ -12,7 +12,7 @@
   * [rdf2web](#rdf2web)
   * [web2rdf](#web2rdf)
   * [graph analysis](#graph-analysis)
-* [Visualization](#visualization)
+* [Interfaces](#interfaces)
 * [Natural Language Processing](#natural-language-processing)
 * [Text-based adventure games](#text-based-adventure-games)
 * [Probabilistic Programming](#probabilistic-programming)
@@ -90,13 +90,15 @@
   - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
   - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
 
-## Visualization
-  - ResearchSpace
+## Interfaces
+  - [ResearchSpace](https://public.researchspace.org/resource/Start)
     - Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
-      - [ResearchSpace](https://public.researchspace.org/resource/Start)
-      - [on GitHub](https://github.com/researchspace/researchspace)
+    - [on GitHub](https://github.com/researchspace/researchspace)
   - [International Image Interoperability Framework (IIIF)](http://iiif.io/)
     - Pan, zoom, highlight images; natively cooperates with LoD; used in Linked Canvas
+  - [MusicBrainz test site](http://test.musicbrainz.org/)
+  - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
+  - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
 ## Natural Language Processing
   - Natural Language Toolkit (NLTK)
