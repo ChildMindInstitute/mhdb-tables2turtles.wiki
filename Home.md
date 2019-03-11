@@ -15,7 +15,7 @@
 ## Long-term goals
 
 ### 1. Create a comprehensive, adaptive, online mental health assessment tool
-We are amassing thousands of mental health questions from established questionnaires in our database to:
+  - Create a repository of thousands of mental health questions from established questionnaires in our database (DONE).
   - Derive a comprehensive set of unique (non-redundant) questions.
   - Rank the most informative questions related to mental health with respect to a representative sample population, such as our [Healthy Brain Network](healthybrainnetwork.org) participants. 
   - Much as you can build your own personality profile using an online questionnaire, we want to build an [adaptive questionnaire](https://matter.childmind.org/m3q) to help you build your own mental health profile.
