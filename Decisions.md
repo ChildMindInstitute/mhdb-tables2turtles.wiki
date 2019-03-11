@@ -62,13 +62,13 @@ Rebuttal: Qualified relations (to apply properties to predicates)
 - [Diagrams](https://github.com/w3c-social/social-vocab/wiki/Verbs---owl:Class-vs.-rdf:Property)
 - [RDF reification and “Reification Done Right”](https://wiki.blazegraph.com/wiki/index.php/Reification_Done_Right)
 
-#### RDF inference rule?
+##### RDF inference rule?
 > Inference rules are built around RDFS and OWL which is focusing mainly on type and set relationships and is implemented using a Rule: (conditions => derived triple) expression. But it is not easy to express a derived triples whose object’s value is an expression of existing triples.
 > - Family income is the sum of all individual member’s income
 
 Question: I assume you could write a sparql query with CONSTRUCT and SUM to create an rdf triple that computes this for a given set of triples, but doesn't this statement seem like something that should go in an ontology?
 
-#### Support of fuzzy matches with ranked results?
+##### Support of fuzzy matches with ranked results?
 > SPARQL is based on a boolean query model which is designed for exact match. Express a fuzzy match with ranked result is very difficult.
 > - Find the top 20 posts that is “similar” to this post ranked by degree of similarity (let's say similarity is measured by the number of common tags that the 2 posts share)
 
