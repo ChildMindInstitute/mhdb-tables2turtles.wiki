@@ -14,7 +14,7 @@
 
 ## Long-term goals
 
-### 1. Create a comprehensive, adaptive, online mental health assessment questionnaire
+### 1. Create a comprehensive, adaptive, online mental health assessment tool
 We are amassing thousands of mental health questions from established questionnaires in our database to:
   - Derive a comprehensive set of unique (non-redundant) questions.
   - Rank the most informative questions related to mental health with respect to a representative sample population, such as our [Healthy Brain Network](healthybrainnetwork.org) participants. 
