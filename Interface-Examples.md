@@ -1,3 +1,0 @@
-- [MusicBrainz test site](http://test.musicbrainz.org/)
-- [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
-- [Reasonator](https://tools.wmflabs.org/reasonator/)
