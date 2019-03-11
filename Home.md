@@ -12,7 +12,7 @@
   - people/labs/institutes
   - publications (via PubMed)
 
-## Long-term goals
+## Goals
 
 ### 1. Create a comprehensive, adaptive, online mental health assessment tool
   - Create a repository of thousands of mental health questions from established questionnaires in our database (DONE).
