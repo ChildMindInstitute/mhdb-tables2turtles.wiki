@@ -32,8 +32,7 @@ Generally speaking, skos:Concepts are definitional abstract concepts whereas rdf
 ### RDF vs. property graphs
 - [Quora discussion](https://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 - [Answer in Stackoverflow](http://stackoverflow.com/questions/30166007/graph-databases-vs-triple-stores-when-to-use-which)
-
-#### “Limitations of SPARQL” - [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html)
+- “Limitations of SPARQL” [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html) with major points and rebuttals below:
 
 ##### Support of Negation
 > Because of the “Open World” assumption, SPARQL doesn’t support “negation” well, this means expressing "negation" in SPARQL is not easy.
