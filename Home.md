@@ -1,8 +1,4 @@
-[[[/images/ikigai.png|MHDB 生き甲斐]]](/ChildMindInstitute/mhdb/wiki/images/ikigai.xcf)
-
-(image inspired by ["Ikigai: The Japanese Secret to a Long and Happy Life Might Just Help You Live a More Fulfilling Life" by Thomas Oppong](https://medium.com/thrive-global/ikigai-the-japanese-secret-to-a-long-and-happy-life-might-just-help-you-live-a-more-fulfilling-9871d01992b7))
-
-## Content
+## Table of Contents
   - mental health disorders (DSM-5)
   - mental health signs and symptoms (DSM-5)
   - mental health assessment questions and questionnaires
