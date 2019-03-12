@@ -13,8 +13,8 @@
   * [web2rdf](#web2rdf)
   * [graph analysis](#graph-analysis)
 * [Interfaces](#interfaces)
-* [Natural Language Processing](#natural-language-processing)
 * [Text-based adventure games](#text-based-adventure-games)
+* [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
 * [Linked data bibliography](#linked-data-bibliography)
 
@@ -100,13 +100,6 @@
   - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
-## Natural Language Processing
-  - Natural Language Toolkit (NLTK)
-    - [NLTK Book](http://www.nltk.org/book/)
-    - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
-  - scikit-learn
-    - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-
 ## Text-based adventure games
 _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
   - _Colossal Cave Adventure_
@@ -121,6 +114,13 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
     - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
   - _The Oregon Trail_
     - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
+
+## Natural Language Processing
+  - Natural Language Toolkit (NLTK)
+    - [NLTK Book](http://www.nltk.org/book/)
+    - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
+  - scikit-learn
+    - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
 
 ## Probabilistic Programming
   - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
