@@ -1,4 +1,9 @@
 ## Table of Contents
+* [Contents of the database](#contents)
+* [Goals[(#goals)
+* [Some possible future extensions/integrations](#future)
+
+## Contents of the database
   - mental health disorders (DSM-5)
   - mental health signs and symptoms (DSM-5)
   - mental health assessment questions and questionnaires
