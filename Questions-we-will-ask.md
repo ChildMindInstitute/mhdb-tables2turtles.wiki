@@ -13,6 +13,7 @@
 ### Diagnoses & Indicators	
   - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
   - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
+
 ### Diagnoses & Sensors	 
   - Which disorders could one diagnose based on sensor measures (of signs)?
   - How many disorder-specific technological products (apps, games, etc.) can we find? 
