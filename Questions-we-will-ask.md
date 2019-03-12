@@ -9,39 +9,39 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
-  - Indicators	
+  - & Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
-  - Sensors	 
+  - & Sensors	 
     - Which disorders could one diagnose based on sensor measures (of signs)?
     - How many disorder-specific technological products (apps, games, etc.) can we find? 
-  - Questions	 
+  - & Questions	 
     - Which questions are disorder-specific?
     - Which questions are shared across disorder-specific questionnaires?
-  - Responses	 
+  - & Responses	 
     - Which disorders could one diagnose based on a single response?
     - Which disorders could one diagnose based on a specific pattern of responses?
     - Are diagnoses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
     - Are diagnoses correlated with demographic factors (age, sex, etc.)?
-  - Tasks
+  - & Tasks
     - Which performance-based tasks are considered disorder-specific?
     - Which disorders could one diagnose based on one or more tasks?
     - Which disorders correspond to which cognitive/emotional domains?
-  - Publications
+  - & Publications
     - With what prevalence do which diagnoses cooccur?
     - How many scientific articles have been published on each diagnostic category?  
 
 ### Indicators							
-  - Indicators
+  - Indicators & Indicators
     - Which symptoms map to which signs?
     - Which signs and which symptoms map to which behaviors?
-  - Dimensions	
+  - Indicators & Dimensions	
     - Which dimensions are relevant to each indicator?						
-  - Sensors	 
+  - Indicators & Sensors	 
     - Which signs could one measure with which sensors?
     - Which symptoms could be operationally measured by sensors?
     - Which products claim to measure which indicators?
-  - Questions	 
+  - Indicators & Questions	 
     - Which questions correspond to which DSM-5 indicators?
     - Which questions are indicator-specific?
     - Which symptoms can only be operationalized by self-report?
@@ -74,7 +74,6 @@
     - Has the effect of adding dimensions to questions in existing questionnaires been studied?
 
 ### Sensors
-#### and Indicators 1
   - Sensors	 
     - Which sensors are used in which technologies/products?
   - Questions	 
