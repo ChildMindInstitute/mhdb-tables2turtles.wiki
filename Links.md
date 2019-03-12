@@ -15,7 +15,7 @@
 * [Natural Language Processing](#natural-language-processing)
 * [Text-based adventure games](#text-based-adventure-games)
 * [Probabilistic Programming](#probabilistic-programming)
-* [Bibliography](#linked-data-bibliography) (for linked data)
+* [Bibliography](#linked-data-bibliography)
 
 ## MHDB example
   - [Preview mhdb so far](http://54.210.58.138:7200)
