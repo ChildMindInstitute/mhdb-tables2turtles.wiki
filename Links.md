@@ -137,7 +137,6 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
 
 ## Bibliography
-  - Unified Medical Language System (UMLS) Terminology Services (UTS): https://uts.nlm.nih.gov//home.html
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
   - The Apache Software Foundation. (2017a, February 8). Apache TinkerPop. http://tinkerpop.apache.org/
   - The Apache Software Foundation. (2017b, February 8). TinkerPop3 Documentation. http://tinkerpop.apache.org/docs/current/reference/
@@ -157,7 +156,7 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - Hartig, O. (2014). Reconciliation of RDF* and Property Graphs. arXiv:1409.3288 [Cs]. http://arxiv.org/abs/1409.3288
   - Hastings, J., Ceusters, W., Jensen, M., Mulligan, K., & Smith, B. (2012). Representing mental functioning: Ontologies for mental health and disease. In ICBO 2012: 3rd International Conference on Biomedical Ontology. Graz: Citeseer. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.308.236&rep=rep1&type=pdf
   - He Group. (2013, November 5). Mental Functioning Ontology. Ontobee. http://www.ontobee.org/ontology/MF
-Institute for Genome Sciences @ University of Maryland. (2017, April 5). Disease Ontology. http://www.disease-ontology.org/
+  - Institute for Genome Sciences @ University of Maryland. (2017, April 5). Disease Ontology. http://www.disease-ontology.org/
   - JanusGraph Authors. (2017a). Bulk Loading. In JanusGraph Documentation. http://docs.janusgraph.org/latest/bulk-loading.html
   - JanusGraph Authors. (2017b). JanusGraph: Distributed Graph Database. http://janusgraph.org/
   - Longabaugh, W. (2017, February 9). Combing the Hairball. http://biofabric.blogspot.com
@@ -177,18 +176,18 @@ Institute for Genome Sciences @ University of Maryland. (2017, April 5). Disease
   - Pastor Sánchez, J. A. (2013, May 20). UNESCO Thesaurus. SKOS. http://skos.um.es/unescothes/
   - PatientsLikeMe. (2017). PatientsLikeMe. https://www.patientslikeme.com/
   - Peleg, M. (2015, April 7). Autism DSM-ADI-R ontology. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ADAR/
-schema.org. (2017, May 9). schema.org. http://schema.org/
+  - schema.org. (2017, May 9). schema.org. http://schema.org/
   - Solid. (2017). Solid · GitHub. https://github.com/solid/
   - Stanford University. (2016). protégé. http://protege.stanford.edu/
   - Stevens, R. D. (2013, May 16). Which is used most for biomedical ontologies: OBO Format or OWL? Robert Stevens’ Blog. https://robertdavidstevens.wordpress.com/2013/05/16/which-is-used-most-for-biomedical-ontologies-obo-format-or-owl/
   - Systap, LLC. (2017). Blazegraph. https://www.blazegraph.com/
+  - Unified Medical Language System (UMLS) Terminology Services (UTS): https://uts.nlm.nih.gov//home.html
   - US Department of Health & Human Services. (2017). uts-rest-api. https://github.com/HHS/uts-rest-api
   - Utecht, J., & Brochhausen, M. (2015). Measuring the Usability of Triple Stores for Knowledge Management on Trauma Care Organizations. CEUR Workshop Proceedings, 1546, 241–242. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4803025/pdf/nihms767827.pdf
   - van Assem, M., Malaisé, V., Miles, A., & Schreiber, G. (2007, February 9). Case 3: MeSH. A Method to Convert Thesauri to SKOS. http://thesauri.cs.vu.nl/eswc06/
   - von Schweber, E. (2007, August). Case Study: Composing Safer Drug Regimens for the Individual Patient using Semantic Web Technologies. W3C > Semantic Web Use Cases and Case Studies. https://www.w3.org/2001/sw/sweo/public/UseCases/PharmaSurveyor/
   - World Health Organization. (2016, November 29). ICD-10 Version:2016. http://apps.who.int/classifications/icd10/browse/2016/en
-  - World Health Organization. (2017a, February 6). International Classification of Diseases, Version 10. NCBO   -   
-  - BioPortal. http://bioportal.bioontology.org/ontologies/ICD10
+  - World Health Organization. (2017a, February 6). International Classification of Diseases, Version 10. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10
   - World Health Organization. (2017b, February 6). International Classification of Diseases, Version 10 - Clinical Modification. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10CM
   - World Health Organization. (2017c, February 6). International Classification of Diseases, Version 10 - Procedure Coding System. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10PCS
 
