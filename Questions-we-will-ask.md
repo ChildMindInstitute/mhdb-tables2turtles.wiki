@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
+  * [& Indicators](#diagnoses-and-indicators)	
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
@@ -9,7 +10,7 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
-  - Indicators	
+  #### & Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
   - Sensors	 
