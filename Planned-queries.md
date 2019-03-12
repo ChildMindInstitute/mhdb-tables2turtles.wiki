@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Disorders](#disorders) (from the DSM-5)
 * [Indicators](#indicators) (signs and symptoms from the DSM-5, behaviors)	
 * [Dimensions](#dimensions) (frequency, duration, intensity, etc.)
