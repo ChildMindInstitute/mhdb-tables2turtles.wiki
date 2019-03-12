@@ -52,7 +52,7 @@
   - Responses + Indicators
     - How much do responses to questions about the same indicator correlate with one another?
     - What pattern of responses map to which indicators?
-    - Are patterns of responses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
+    - Are patterns of responses correlated with who (self, parent, etc.) is the respondent?
     - Are patterns of responses correlated with demographic factors (age, sex, etc.)?
   - Tasks + Indicators
     - Which indicators can be measured by performance-based tasks?
@@ -62,7 +62,6 @@
   - Publications + Indicators
     - How many scientific articles have been published on each indicator?  
     - Which symptoms have been studied longitudinally?
-    - Which symptoms have been studied using ecological momentary assessments?
 
 ### Dimensions
   - Sensors + Dimensions
@@ -74,7 +73,7 @@
   - Tasks + Dimensions
     - What dimensions are covered by each task?
   - Publications + Dimensions
-    - Has the effect of adding dimensions to questions in existing questionnaires been studied?
+    - Has the effect of adding dimensions to questions in questionnaires been studied?
 
 ### Sensors
   - Sensors + Sensors
@@ -91,8 +90,7 @@
   - Domains + Sensors
     - Which cognitive/emotional domains can be measured by which technologies?
   - Publications + Sensors
-    - How many scientific articles have been published on each mental health technology?  
-    - How many publications are there on a given mental health technology?
+    - How many scientific articles have been published on a particular mental health technology?  
 
 ### Questions
   - Questions + Questions
@@ -108,24 +106,22 @@
     - Which questions correspond to which cognitive/emotional domains?
   - Publications + Questions
     - How many scientific articles have been published that made use of a given questionnaire?
-    - What are the sample sizes and demographics for which questionnaires have been normed or tested?
-    - What statistical methods have been used to validate questionnaires?
+    - What sample sizes and demographics have taken which questionnaires?
 
 ### Responses
   - Publications + Responses
-    - Can we find scientific articles on a given response-type in questionnaires?
+    - How many studies use a particular question response type?
 
 ### Tasks
   - Domains + Tasks
     - Which tasks correspond to which cognitive/emotional domains?
     - Which cognitive tasks belong to the same cognitive domain?
   - Publications + Tasks
-    - Which cognitive tasks have been used in research studies?
-    - Which cognitive tasks have been used in ecological momentary assessment studies?
+    - How many scientific articles have been published on a particular cognitive task?
 
 ### Domains		
   - Publications + Domains
-    - How many studies have been conducted on a given cognitive/emotional domain?
+    - How many scientific articles have been published on a particular cognitive/emotional domain?
 
 ### Publications		
   - Publications + Publications
