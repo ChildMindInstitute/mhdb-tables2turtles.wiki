@@ -1,11 +1,11 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
-  * [+ Indicators](#diagnosesindicators)
+  * [D + Indicators](#diagnosesindicators)
   * [+ Sensors](#diagnosessensors)
   * [+ Questions](#diagnosesquestions)	
   * [+ Responses](#diagnosesresponses)	
   * [+ Tasks](#diagnosestasks)	
-  * [+ Publications](#diagnosespublications)
+  * [D + Publications](#diagnosespublications)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
@@ -15,7 +15,7 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
-#### + Indicators	
+#### D + Indicators	
   - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
   - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
 #### + Sensors	 
@@ -33,7 +33,7 @@
   - Which performance-based tasks are considered disorder-specific?
   - Which disorders could one diagnose based on one or more tasks?
   - Which disorders correspond to which cognitive/emotional domains?
-#### + Publications
+#### D + Publications
   - With what prevalence do which diagnoses cooccur?
   - How many scientific articles have been published on each diagnostic category?  
 
