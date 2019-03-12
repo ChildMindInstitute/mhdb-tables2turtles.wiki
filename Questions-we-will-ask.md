@@ -28,6 +28,7 @@
     - Which disorders could one diagnose based on one or more tasks?
     - Which disorders correspond to which cognitive/emotional domains?
   - Publications
+    - With what prevalence do which diagnoses cooccur?
     - How many scientific articles have been published on each diagnostic category?  
 
 ### Indicators (signs/symptoms/behaviors)							
@@ -47,6 +48,7 @@
     - Which symptoms can only be inferred by a third party?
     - How much overlap of indicators is there across questionnaires?
   - Responses	 
+    - How much do responses to questions about the same indicator correlate with one another?
     - What pattern of responses map to which indicators?
     - Are patterns of responses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
     - Are patterns of responses correlated with demographic factors (age, sex, etc.)?
@@ -56,6 +58,8 @@
     - Which indicators correspond to which cognitive/emotional domains?
   - Publications 
     - How many scientific articles have been published on each indicator?  
+    - Which symptoms have been studied longitudinally?
+    - Which symptoms have been studied using ecological momentary assessments?
 
 ### Dimensions (such as frequency)
   - Sensors	 
@@ -71,78 +75,48 @@
 
 ### Sensors (or other technologies)
   - Sensors	 
-    -  Which sensors are used by which technologies/products?
+    - Which sensors are used in which technologies/products?
   - Questions	 
+    - For which questions can a sensor provide more information?
+    - For which sensors can questions provide more information?
     - Which questions can be answered by one or more sensors?
   - Responses	 
     - What pattern of responses correlate with which sensors?
   - Tasks
+    - Which performance-based tasks have been digitized?
     - Which sensors are used for which digital performance-based tasks?
     - Which cognitive/emotional domains can be measured by which technologies?
   - Publications 
     - How many scientific articles have been published on each mental health technology?  
+    - How many publications are there on a given mental health technology?
 
 ### Questions (mental health assessments)
-  - Sensors	 
-    - What combinations of questions and sensors can provide different kinds of information about the same symptom or phenomenon?
-    - For which questions can a sensor provide more information?
-    - For which sensors can questions provide more information?
-    - Which questions could be operationally measured by sensors?
-    - Which questions can only be operationalized by self-report?
-    - Which questions can only be answered by a third party?
-    - Which projects use the same questions/questionnaires?
   - Questions	 
-    - Which questions are similar to each other/grouped under the same category?
+    - How much overlap is there across questionnaires?
+  - Responses
     - Which questions have the same answer scale?
-  - Responses	 
-    - What are the pairwise correlations between answers and questions?		
+    - What type of answers are in each questionnaire?			
+    - Which questions can only be answered by self-report and which by a third party?
   - Tasks	
-  - Publications 
+    - Which questions can be answered using performance-based tasks?
+    - Which questionnaires include performance-based measures? 
+    - Which questions correspond to which cognitive/emotional domains?
+  - Publications
+    - How many scientific articles have been published that made use of a given questionnaire?
+    - What are the sample sizes and demographics for which questionnaires have been normed or tested?
+    - What statistical methods have been used to validate questionnaires?
 
 ### Responses
-  - Indicators	
-    - How well do responses to questions about the same symptom correspond to one another?
-    - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and symptoms?
-    - Do demographic factors (age, sex, etc.) affect the correlation between responses and symptoms?
-  - Sensors	 
-    - Where sensors and questions attempt to measure the same information, how well do the measurements agree?	
-  - Questions	 
-    - What type of answers are in each questionnaire?			
-  - Responses	 
-  - Tasks	
   - Publications 
+    - Can we find scientific articles on a given response-type in questionnaires?
 
-#### Tasks (performance-based assessments)
-  - Diagnoses	
-  - Indicators	
-  - Dimensions	
-  - Sensors	 
-    - Which cognitive tasks are digitized?
-  - Questions	 
-    - Which questionnaires have performance based measures (cognitive tasks)? 
-    - Which questions can be measured objectively using cognitive tasks?
-  - Responses	 
+### Tasks (performance-based assessments)
   - Tasks	
     - Which cognitive tasks belong to the same cognitive domain?
-    - Which versions of this task have been used? / How many assessments has this task featured in?
-    - Which cognitive tasks follow this mechanism?
   - Publications 
     - Which cognitive tasks have been used in research studies?
-    - Which cognitive tasks have been used in EMAs?
+    - Which cognitive tasks have been used in ecological momentary assessment studies?
 
 ### Publications		
-  - Diagnoses	
-  - Indicators	
-    - Which symptoms have been studied longitudinally?
-    - Which symptoms have been studied using EMAs?
-  - Sensors	 
-    - How many products are included in publications/have publications on them?
-  - Questions	 
-    - How have questions been generated in existing questionnaires?
-    - What is the sample size and demographics on which questionnaires have been tested?
-    - What statistical methods/analyses have been used to validate questionnaires?
-  - Responses	 
-  - Tasks	
   - Publications 
-    - Which publications address the same sensors/measures/categories in the database?
-    - Which publications are linked to each other in the database (research publication cited by another project)
+    - Which publications are cited by which other publications in the database?
