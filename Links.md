@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 
 * [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
@@ -18,31 +18,31 @@
 * [Probabilistic Programming](#probabilistic-programming)
 * [Text-based adventure games](#text-based-adventure-games)
 
-## Example of MHDB
+### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
   - [Example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
 
-## Linked data
+### Linked data
 
-### learn
+#### learn
   - [EUCLID: EdUcational Curriculum for the usage of LInked Data](http://www.euclid-project.eu/index.html)
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
   - [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/#htoc10)
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
   - [Best Practice Recipes for Publishing RDF Vocabularies](https://www.w3.org/TR/swbp-vocab-pub/)
 
-### multi-purpose
+#### multi-purpose
   - [Protégé](http://protege.stanford.edu/)
   - [GraphDB](http://graphdb.ontotext.com/)
 
-### convert2rdf
+#### convert2rdf
   - [Alternative Tabular to RDF converters · timrdf/csv2rdf4lod-automation Wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data and improving it
     - [on GitHub](https://github.com/OpenRefine/OpenRefine)
   - Using LOD Refine to transform tabular relations to property/predicate graph relations [YouTube](https://www.youtube.com/watch?v=UsbDUzizpCU)
   - [Annotator | NCBO BioPortal](https://bioportal.bioontology.org/annotator)
 
-### query
+#### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
   - [Query repository · bio2rdf/bio2rdf-scripts Wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
   - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
@@ -51,19 +51,19 @@
   - [Apache Solr](http://lucene.apache.org/solr/)
     - Indexing for more forgiving search term capabilities; used in Linked Canvas
 
-### rdf tools
+#### rdf tools
   - [Validata: RDF Validator](https://www.w3.org/2015/03/ShExValidata/)
   - [RDFLib/rdflib: RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.](https://github.com/RDFLib/rdflib)
   - [lambdamusic/Ontospy: Python toolkit for inspecting linked data knowledge models AKA ontologies or vocabularies.](https://github.com/lambdamusic/Ontospy)
 
-### vocabularies
+#### vocabularies
   - [LODStats - 2593 Vocabularies](http://stats.lod2.eu/vocabularies)
   - [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/)
   - [namespace lookup for RDF developers | prefix.cc](http://prefix.cc/)
   - [sameAs](http://sameas.org/)
   - [Search | NCBO BioPortal](https://bioportal.bioontology.org/search)
 
-### ontologies
+#### ontologies
   - [PAV ― Provenance, Authoring and Versioning](http://pav-ontology.github.io/pav/)
   - [Protege](http://protege.stanford.edu/)
   - [BioPortal Ontology Browser](https://bioportal.bioontology.org/ontologies)
@@ -71,10 +71,10 @@
   - [Ontobee: MF](http://www.ontobee.org/ontology/MF?iri=http://purl.obolibrary.org/obo/NBO_0000015)
   - [Bio2RDF v2.7a](http://bio2rdf.org/)
 
-### reasoners
+#### reasoners
   - [List of Reasoners | OWL research at the University of Manchester](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
 
-### rdf2web
+#### rdf2web
   - [PURL Administration](https://archive.org/services/purl/)
   - [Callimachus Documentation](http://callimachusproject.org/documentation.xhtml?view)
   - [Welcome - the Datahub](https://datahub.io/)
@@ -82,15 +82,15 @@
   - [specgen/specgen: My modified, extended and more generalized version of Danbri‘s SpecGen version 5\. My SpecGen version 6 is able to generate a XHTML+RDFa ontology specification with common concepts and properties based on OWL, RDFS and RDF, and parse the](https://github.com/specgen/specgen)
   - [Solid](https://github.com/solid/)
 
-### web2rdf
+#### web2rdf
   - [URIBurner](http://linkeddata.uriburner.com/)
 
-### graph analysis
+#### graph analysis
   - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
   - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
   - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
 
-## Linked data interfaces
+### Linked data interfaces
   - [ResearchSpace](https://public.researchspace.org/resource/Start)
     - Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
     - [on GitHub](https://github.com/researchspace/researchspace)
@@ -100,7 +100,7 @@
   - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
-## Linked data bibliography
+### Linked data bibliography
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
   - The Apache Software Foundation. (2017a, February 8). Apache TinkerPop. http://tinkerpop.apache.org/
   - The Apache Software Foundation. (2017b, February 8). TinkerPop3 Documentation. http://tinkerpop.apache.org/docs/current/reference/
@@ -155,14 +155,14 @@
   - World Health Organization. (2017b, February 6). International Classification of Diseases, Version 10 - Clinical Modification. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10CM
   - World Health Organization. (2017c, February 6). International Classification of Diseases, Version 10 - Procedure Coding System. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10PCS
 
-## Natural Language Processing
+### Natural Language Processing
   - Natural Language Toolkit (NLTK)
     - [NLTK Book](http://www.nltk.org/book/)
     - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
   - scikit-learn
     - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
 
-## Probabilistic Programming
+### Probabilistic Programming
   - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
   - [Jupyter Notebook Viewer](http://nbviewer.jupyter.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Prologue/Prologue.ipynb)
   - [Probabilistic Models of Cognition - 2nd Edition](https://probmods.org/)
@@ -176,7 +176,7 @@
   - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
   - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
 
-## Text-based adventure games
+### Text-based adventure games
 _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
   - _Colossal Cave Adventure_
     - [_Colossal Cave Adventure_](http://www.amc.com/shows/halt-and-catch-fire/colossal-cave-adventure/landing)
