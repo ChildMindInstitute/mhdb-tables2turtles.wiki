@@ -9,7 +9,7 @@
 * [Domains](#domains) (cognitive/emotional categories)	
 * [Publications](#publications) (from PubMed)
 
-## Diagnoses
+### Diagnoses
   - Indicators + Diagnoses
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
@@ -33,7 +33,7 @@
     - With what prevalence do which diagnoses cooccur?
     - How many scientific articles have been published on each diagnostic category?  
 
-## Indicators							
+### Indicators							
   - Indicators + Indicators
     - Which symptoms map to which signs?
     - Which signs and which symptoms map to which behaviors?
