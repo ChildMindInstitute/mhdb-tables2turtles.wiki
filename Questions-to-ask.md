@@ -2,7 +2,7 @@
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
 * [Indicators](#indicators) (signs, symptoms, behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
-* [Sensors](#sensors) (or other technologies)	
+* [Technologies](#technologies) (such as sensors, apps, games,...)	
 * [Questions](#questions) (in mental health assessments)	
 * [Responses](#responses) (to mental health assessments)	
 * [Tasks](#tasks) (performance-based assessments)
@@ -13,7 +13,7 @@
   - Indicators + Diagnoses
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
-  - Sensors + Diagnoses	 
+  - Technologies + Diagnoses	 
     - Which disorders could one diagnose based on sensor measures (of signs)?
     - How many disorder-specific technological products (apps, games, etc.) can we find? 
   - Questions + Diagnoses
@@ -39,7 +39,7 @@
     - Which signs and which symptoms map to which behaviors?
   - Dimensions + Indicators	
     - Which dimensions are relevant to each indicator?						
-  - Sensors + Indicators
+  - Technologies + Indicators
     - Which signs could one measure with which sensors?
     - Which symptoms could be operationally measured by sensors?
     - Which products claim to measure which indicators?
@@ -64,7 +64,7 @@
     - Which symptoms have been studied longitudinally?
 
 ### Dimensions
-  - Sensors + Dimensions
+  - Technologies + Dimensions
     -  Which dimensions can be measured by which technologies?
   - Questions + Dimensions	
     - What dimensions are covered by each question?
@@ -75,8 +75,8 @@
   - Publications + Dimensions
     - Has the effect of adding dimensions to questions in questionnaires been studied?
 
-### Sensors
-  - Sensors + Sensors
+### Technologies
+  - Technologies + Technologies
     - Which sensors are used in which technologies/products?
   - Questions + Sensors	 
     - For which questions can a sensor provide more information?
