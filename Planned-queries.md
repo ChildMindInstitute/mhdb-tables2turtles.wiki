@@ -1,37 +1,37 @@
 ## Table of Contents
-* [Diagnoses](#diagnoses) (DSM-5 disorders)
-* [Indicators](#indicators) (signs, symptoms, behaviors)	
-* [Dimensions](#dimensions) (such as frequency)	
-* [Technologies](#technologies) (such as sensors, apps, games,...)	
+* [Disorders](#disorders) (from the DSM-5)
+* [Indicators](#indicators) (signs and symptoms from the DSM-5, behaviors)	
+* [Dimensions](#dimensions) (frequency, duration, intensity, etc.)
+* [Technologies](#technologies) (sensors, apps, games, etc.)	
 * [Questions](#questions) (in mental health assessments)	
 * [Responses](#responses) (to mental health assessments)	
 * [Tasks](#tasks) (performance-based assessments)
 * [Domains](#domains) (cognitive/emotional categories)	
 * [Publications](#publications) (from PubMed)
 
-### Diagnoses
-  - Indicators + Diagnoses
-    - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
-    - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
-  - Technologies + Diagnoses	 
+### Disorders
+  - Indicators + Disorders
+    - Which disorders have completely unique sets of indicators and which indicators are disorder-specific?
+    - Which disorders share one or more indicators and which indicators are shared across disorders?
+  - Technologies + Disorders	 
     - Which disorders could one diagnose based on sensor measures (of signs)?
     - How many disorder-specific technological products (apps, games, etc.) can we find? 
-  - Questions + Diagnoses
+  - Questions + Disorders
     - Which questions are disorder-specific?
     - Which questions are shared across disorder-specific questionnaires?
-  - Responses + Diagnoses
+  - Responses + Disorders
     - Which disorders could one diagnose based on a single response?
     - Which disorders could one diagnose based on a specific pattern of responses?
     - Are diagnoses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
     - Are diagnoses correlated with demographic factors (age, sex, etc.)?
-  - Tasks + Diagnoses
+  - Tasks + Disorders
     - Which performance-based tasks are considered disorder-specific?
     - Which disorders could one diagnose based on one or more tasks?
-  - Domains + Diagnoses
+  - Domains + Disorders
     - Which disorders correspond to which cognitive/emotional domains?
-  - Publications + Diagnoses
-    - With what prevalence do which diagnoses cooccur?
-    - How many scientific articles have been published on each diagnostic category?  
+  - Publications + Disorders
+    - With what prevalence do which disorders cooccur?
+    - How many scientific articles have been published on each disorder?  
 
 ### Indicators							
   - Indicators + Indicators
