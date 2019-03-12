@@ -4,7 +4,7 @@
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
-  * [and Indicators](#sensors-and-indicators)	
+  * [and Indicators 1](#sensors-and-indicators)	
 * [Questions](#questions) (in mental health assessments)	
 * [Responses](#responses) (to mental health assessments)	
 * [Tasks](#tasks) (performance-based assessments or cognition/emotion domains)	
@@ -76,7 +76,7 @@
     - Has the effect of adding dimensions to questions in existing questionnaires been studied?
 
 ### Sensors
-#### and Indicators
+#### and Indicators 1
   - Sensors	 
     - Which sensors are used in which technologies/products?
   - Questions	 
