@@ -1,9 +1,9 @@
 ## Table of Contents
-* [Contents of the database](#contents)
+* [Database contents](#database-contents)
 * [Goals](#goals)
-* [Future considerations](#future)
+* [Future considerations](#future-considerations)
 
-## Contents of the database
+## Database contents
   - mental health disorders (DSM-5)
   - mental health signs and symptoms (DSM-5)
   - mental health assessment questions and questionnaires
@@ -35,8 +35,8 @@ As we collect sensor/app data from patients or study participants, we can examin
 If someone were to take an adaptive questionnaire (#1), their pattern of responses should be matched against the patterns of responses of thousands of others to make predictions about outcomes for different therapies, including use of different technologies.
 
 ## Future considerations
-  -- [Mindlogger](https://matter.childmind.org/mindlogger.html): our data collection / survey platform
-  -- Ranking/rating technologies or projects
-  -- [Experiment Factory](https://expfactory.github.io/experiments/) integration
-  -- [Choose Your Own Adventure](https://github.com/ChildMindInstitute/mhdb/wiki/Text-based-adventure-games)
-  -- UX Personae
+  - [Mindlogger](https://matter.childmind.org/mindlogger.html): our data collection / survey platform
+  - Ranking/rating technologies or projects
+  - [Experiment Factory](https://expfactory.github.io/experiments/) integration
+  - [Choose Your Own Adventure](https://github.com/ChildMindInstitute/mhdb/wiki/Text-based-adventure-games)
+  - UX Personae
