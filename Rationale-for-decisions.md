@@ -1,8 +1,8 @@
-### Table of Contents
+## Table of Contents
 * [rdfs:subClassOf vs. skos:broader](#subClassOf)
 * [RDF vs. property graphs](#rdf-vs-property-graphs)
 
-### rdfs:subClassOf vs. skos:broader
+## rdfs:subClassOf vs. skos:broader
 Generally speaking, skos:Concepts are definitional abstract concepts whereas rdfs:Classes are the classes of actualized concepts. For the most part, rdfs:Classes and their relationships are what we want.
 
 > The rdfs:domain of rdfs:subClassOf is rdfs:Class. The rdfs:range of rdfs:subClassOf is rdfs:Class. 
@@ -33,7 +33,7 @@ Generally speaking, skos:Concepts are definitional abstract concepts whereas rdf
 - [Using OWL and SKOS](https://www.w3.org/2006/07/SWD/SKOS/skos-and-owl/master.html)
 - [Ontologies, thesauri, and SKOS](http://baskauf.blogspot.com/2016/03/ontologies-thesauri-and-skos.html)
 
-### RDF vs. property graphs
+## RDF vs. property graphs
 - [Quora discussion](https://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 - [Answer in Stackoverflow](http://stackoverflow.com/questions/30166007/graph-databases-vs-triple-stores-when-to-use-which)
 - “Limitations of SPARQL” [2010 blog post by non-expert](http://programmingzona.blogspot.com/2010/08/limitations-of-sparql.html) with major points and rebuttals below:
