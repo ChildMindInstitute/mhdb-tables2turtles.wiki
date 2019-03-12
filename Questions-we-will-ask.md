@@ -1,11 +1,11 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
-  * [Diagnoses + Indicators](#diagnosesindicators)
-  * [Diagnoses + Sensors](#diagnosessensors)
-  * [Diagnoses + Questions](#diagnosesquestions)	
-  * [Diagnoses + Responses](#diagnosesresponses)	
-  * [Diagnoses + Tasks](#diagnosestasks)	
-  * [Diagnoses + Publications](#diagnosespublications)
+  * [+ Indicators](#diagnosesindicators)
+  * [+ Sensors](#diagnosessensors)
+  * [+ Questions](#diagnosesquestions)	
+  * [+ Responses](#diagnosesresponses)	
+  * [+ Tasks](#diagnosestasks)	
+  * [+ Publications](#diagnosespublications)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
@@ -15,29 +15,29 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
-#### Diagnoses + Indicators	
+#### + Indicators	
   - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
   - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
-#### Diagnoses + Sensors	 
+#### + Sensors	 
   - Which disorders could one diagnose based on sensor measures (of signs)?
   - How many disorder-specific technological products (apps, games, etc.) can we find? 
-#### Diagnoses + Questions	 
+#### + Questions	 
   - Which questions are disorder-specific?
   - Which questions are shared across disorder-specific questionnaires?
-#### Diagnoses + Responses	 
+#### + Responses	 
   - Which disorders could one diagnose based on a single response?
   - Which disorders could one diagnose based on a specific pattern of responses?
   - Are diagnoses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
   - Are diagnoses correlated with demographic factors (age, sex, etc.)?
-#### Diagnoses + Tasks
+#### + Tasks
   - Which performance-based tasks are considered disorder-specific?
   - Which disorders could one diagnose based on one or more tasks?
   - Which disorders correspond to which cognitive/emotional domains?
-#### Diagnoses + Publications
+#### + Publications
   - With what prevalence do which diagnoses cooccur?
   - How many scientific articles have been published on each diagnostic category?  
 
-### Diagnoses
+### Diagnoses2
   - Diagnoses + Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
