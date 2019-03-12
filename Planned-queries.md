@@ -1,4 +1,5 @@
 ### Table of Contents
+Each section contains questions derived from a pairing with every other section (e.g., Disorders + Indicators, Disorders + Dimensions, etc.), so most of the questions are toward the top:
 * [Disorders](#disorders) (from the DSM-5)
 * [Indicators](#indicators) (signs and symptoms from the DSM-5, behaviors)	
 * [Dimensions](#dimensions) (frequency, duration, intensity, etc.)
