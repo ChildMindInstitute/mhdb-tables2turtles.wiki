@@ -1,11 +1,12 @@
-  - [Diagnoses (DSM-5 disorders)](#diagnoses)
-  - [Indicators (signs/symptoms/behaviors)](#indicators)	
-  - Dimensions (such as frequency)	
-  - [Sensors (or other technologies)](#sensors)	
-  - [Questions (mental health assessments)](#questions)	
-  - [Responses](#responses)	
-  - [Tasks (performance-based tasks)](#tasks)	
-  - [Publications](#publications)
+### Table of Contents
+* [Diagnoses (DSM-5 disorders)](#diagnoses)
+* [Indicators (signs/symptoms/behaviors)](#indicators)	
+* Dimensions (such as frequency)	
+* [Sensors (or other technologies)](#sensors)	
+* [Questions (mental health assessments)](#questions)	
+* [Responses](#responses)	
+* [Tasks (performance-based tasks)](#tasks)	
+* [Publications](#publications)
 
 ### Diagnoses (DSM-5 disorders)
   - Indicators	
