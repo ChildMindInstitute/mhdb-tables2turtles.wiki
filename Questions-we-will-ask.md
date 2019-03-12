@@ -1,6 +1,6 @@
 ### Table of Contents
-* [Diagnoses & Indicators](#diagnoses) (DSM-5 disorders)
-* [Diagnoses & Sensors](#diagnoses) (DSM-5 disorders)
+* [Diagnoses & Indicators](#diagnoses-and-indicators) (DSM-5 disorders)
+* [Diagnoses & Sensors](#diagnoses-and-sensors) (DSM-5 disorders)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
@@ -10,8 +10,8 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses & Indicators	
-    - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
-    - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
+  - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
+  - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
 ### Diagnoses & Sensors	 
     - Which disorders could one diagnose based on sensor measures (of signs)?
     - How many disorder-specific technological products (apps, games, etc.) can we find? 
