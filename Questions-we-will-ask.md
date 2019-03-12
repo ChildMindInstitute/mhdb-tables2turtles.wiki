@@ -15,6 +15,29 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
+#### Diagnoses + Indicators	
+  - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
+  - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
+#### Diagnoses + Sensors	 
+  - Which disorders could one diagnose based on sensor measures (of signs)?
+  - How many disorder-specific technological products (apps, games, etc.) can we find? 
+#### Diagnoses + Questions	 
+  - Which questions are disorder-specific?
+  - Which questions are shared across disorder-specific questionnaires?
+#### Diagnoses + Responses	 
+  - Which disorders could one diagnose based on a single response?
+  - Which disorders could one diagnose based on a specific pattern of responses?
+  - Are diagnoses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
+  - Are diagnoses correlated with demographic factors (age, sex, etc.)?
+#### Diagnoses + Tasks
+  - Which performance-based tasks are considered disorder-specific?
+  - Which disorders could one diagnose based on one or more tasks?
+  - Which disorders correspond to which cognitive/emotional domains?
+#### Diagnoses + Publications
+  - With what prevalence do which diagnoses cooccur?
+  - How many scientific articles have been published on each diagnostic category?  
+
+### Diagnoses
   - Diagnoses + Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
