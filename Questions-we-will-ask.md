@@ -1,5 +1,5 @@
 ### Table of Contents
-* [Diagnoses](#diagnoses) (DSM-5 disorders)
+* [Diagnoses2](#diagnoses2) (DSM-5 disorders)
 * [Diagnoses+Indicators](#diagnoses-and-indicators) (DSM-5 disorders)
 * [Diagnoses+Sensors](#diagnoses-and-sensors) (DSM-5 disorders)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
@@ -10,7 +10,7 @@
 * [Tasks](#tasks) (performance-based assessments or cognition/emotion domains)	
 * [Publications](#publications) (PubMed)
 
-### Diagnoses
+### Diagnoses2
   - & Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
