@@ -1,3 +1,4 @@
+### Table of Contents
 * [rdfs:subClassOf vs. skos:broader](#subClassOf)
 * [RDF vs. property graphs](#rdf-vs-property-graphs)
 
