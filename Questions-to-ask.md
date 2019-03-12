@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
-* [Indicators](#indicators) (signs/symptoms/behaviors)	
+* [Indicators](#indicators) (signs, symptoms, behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
 * [Questions](#questions) (in mental health assessments)	
