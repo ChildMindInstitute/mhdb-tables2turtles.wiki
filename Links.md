@@ -1,5 +1,3 @@
-# Links
-
 * [MHDB example](#mhbd-example)
 * [LinkedData](#linked-data)
   * [learn](#learn)
