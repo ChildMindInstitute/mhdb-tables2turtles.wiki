@@ -3,10 +3,10 @@
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
-* [Questions](#questions) (mental health assessments)	
-* [Responses](#responses)	
-* [Tasks](#tasks) (performance-based assessments)	
-* [Publications](#publications)
+* [Questions](#questions) (in mental health assessments)	
+* [Responses](#responses) (to mental health assessments)	
+* [Tasks](#tasks) (performance-based assessments or cognition/emotion domains)	
+* [Publications](#publications) (PubMed)
 
 ### Diagnoses
   - Indicators	
