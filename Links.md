@@ -22,7 +22,7 @@
   - [Preview mhdb so far](http://54.210.58.138:7200)
   - [Example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
 
-## LinkedData
+## Linked data
 
 ### learn
   - [EUCLID: EdUcational Curriculum for the usage of LInked Data](http://www.euclid-project.eu/index.html)
@@ -190,4 +190,3 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - World Health Organization. (2017a, February 6). International Classification of Diseases, Version 10. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10
   - World Health Organization. (2017b, February 6). International Classification of Diseases, Version 10 - Clinical Modification. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10CM
   - World Health Organization. (2017c, February 6). International Classification of Diseases, Version 10 - Procedure Coding System. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10PCS
-
