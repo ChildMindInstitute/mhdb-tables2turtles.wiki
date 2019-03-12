@@ -1,5 +1,6 @@
 ## Table of Contents
-* [MHDB example](#mhbd-example)
+
+* [MHDB example](#mhdb-example)
 * [Linked data](#linked-data)
   * [learn](#learn)
   * [convert2rdf](#convert2rdf)
@@ -15,8 +16,7 @@
 * [Natural Language Processing](#natural-language-processing)
 * [Text-based adventure games](#text-based-adventure-games)
 * [Probabilistic Programming](#probabilistic-programming)
-* [Bibliography for linked data](#linked-data-bibliography)
-
+* [Linked data bibliography](#linked-data-bibliography)
 
 ## MHDB example
   - [Preview mhdb so far](http://54.210.58.138:7200)
@@ -136,7 +136,7 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
   - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
 
-## Bibliography for linked data
+## Linked data bibliography
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
   - The Apache Software Foundation. (2017a, February 8). Apache TinkerPop. http://tinkerpop.apache.org/
   - The Apache Software Foundation. (2017b, February 8). TinkerPop3 Documentation. http://tinkerpop.apache.org/docs/current/reference/
