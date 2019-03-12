@@ -1,4 +1,3 @@
-# Questions we will be able to ask the database
   - [Diagnoses (DSM-5 disorders)](#diagnoses)
   - [Indicators (signs/symptoms/behaviors)](#indicators)	
   - Dimensions (such as frequency)	
