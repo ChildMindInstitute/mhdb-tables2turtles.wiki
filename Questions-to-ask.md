@@ -5,8 +5,9 @@
 * [Sensors](#sensors) (or other technologies)	
 * [Questions](#questions) (in mental health assessments)	
 * [Responses](#responses) (to mental health assessments)	
-* [Tasks](#tasks) (performance-based assessments or cognition/emotion domains)	
-* [Publications](#publications) (PubMed)
+* [Tasks](#tasks) (performance-based assessments)
+* [Domains](#domains) (cognitive/emotional categories)	
+* [Publications](#publications) (from PubMed)
 
 ### Diagnoses
   - Indicators + Diagnoses
@@ -26,6 +27,7 @@
   - Tasks + Diagnoses
     - Which performance-based tasks are considered disorder-specific?
     - Which disorders could one diagnose based on one or more tasks?
+  - Domains + Diagnoses
     - Which disorders correspond to which cognitive/emotional domains?
   - Publications + Diagnoses
     - With what prevalence do which diagnoses cooccur?
@@ -55,6 +57,7 @@
   - Tasks + Indicators
     - Which indicators can be measured by performance-based tasks?
     - Which performance-based tasks are considered indicator-specific?
+  - Domains + Indicators
     - Which indicators correspond to which cognitive/emotional domains?
   - Publications + Indicators
     - How many scientific articles have been published on each indicator?  
@@ -67,7 +70,7 @@
   - Questions + Dimensions	
     - What dimensions are covered by each question?
   - Responses + Dimensions
-    - If responses are given for more than one dimension, does dimension correlate with sensitivity and/or specificity of responses?
+    - Does increasing the number of dimensions correlate with higher sensitivity and/or specificity of responses?
   - Tasks + Dimensions
     - What dimensions are covered by each task?
   - Publications + Dimensions
@@ -85,6 +88,7 @@
   - Tasks + Sensors
     - Which performance-based tasks have been digitized?
     - Which sensors are used for which digital performance-based tasks?
+  - Domains + Sensors
     - Which cognitive/emotional domains can be measured by which technologies?
   - Publications + Sensors
     - How many scientific articles have been published on each mental health technology?  
@@ -100,6 +104,7 @@
   - Tasks + Questions
     - Which questions can be answered using performance-based tasks?
     - Which questionnaires include performance-based measures? 
+  - Domains + Questions
     - Which questions correspond to which cognitive/emotional domains?
   - Publications + Questions
     - How many scientific articles have been published that made use of a given questionnaire?
@@ -111,11 +116,16 @@
     - Can we find scientific articles on a given response-type in questionnaires?
 
 ### Tasks
-  - Tasks + Tasks	
+  - Domains + Tasks
+    - Which tasks correspond to which cognitive/emotional domains?
     - Which cognitive tasks belong to the same cognitive domain?
   - Publications + Tasks
     - Which cognitive tasks have been used in research studies?
     - Which cognitive tasks have been used in ecological momentary assessment studies?
+
+### Domains		
+  - Publications + Domains
+    - How many studies have been conducted on a given cognitive/emotional domain?
 
 ### Publications		
   - Publications + Publications
