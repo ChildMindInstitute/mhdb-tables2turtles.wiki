@@ -1,5 +1,5 @@
 ### Table of Contents
-Each section contains questions corresponding to every pair of sections (e.g., Disorders + Indicators, Disorders + Dimensions, etc.), so there are a diminishing number of questions toward the bottom:
+Questions are constructed from every pair of sections (e.g., Disorders + Indicators, Disorders + Dimensions, etc.), so there are a diminishing number of questions toward the bottom:
 * [Disorders](#disorders) (from the DSM-5)
 * [Indicators](#indicators) (signs and symptoms from the DSM-5, behaviors)	
 * [Dimensions](#dimensions) (frequency, duration, intensity, etc.)
