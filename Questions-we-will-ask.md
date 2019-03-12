@@ -10,7 +10,7 @@
 * [Publications](#publications) (PubMed)
 
 ### Diagnoses
-  #### & Indicators	
+  - & Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
   - Sensors	 
