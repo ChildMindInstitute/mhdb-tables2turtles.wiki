@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Contents of the database](#contents)
-* [Goals[(#goals)
+* [Goals](#goals)
 * [Some possible future extensions/integrations](#future)
 
 ## Contents of the database
