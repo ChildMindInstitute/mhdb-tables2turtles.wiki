@@ -12,11 +12,11 @@
   * [rdf2web](#rdf2web)
   * [web2rdf](#web2rdf)
   * [graph analysis](#graph-analysis)
-* [Interfaces](#interfaces)
+* [Linked data interfaces](#interfaces)
+* [Linked data bibliography](#linked-data-bibliography)
 * [Text-based adventure games](#text-based-adventure-games)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
-* [Linked data bibliography](#linked-data-bibliography)
 
 ## MHDB example
   - [Preview mhdb so far](http://54.210.58.138:7200)
@@ -90,7 +90,7 @@
   - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
   - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
 
-## Interfaces
+## Linked data interfaces
   - [ResearchSpace](https://public.researchspace.org/resource/Start)
     - Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
     - [on GitHub](https://github.com/researchspace/researchspace)
@@ -114,27 +114,6 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
     - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
   - _The Oregon Trail_
     - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
-
-## Natural Language Processing
-  - Natural Language Toolkit (NLTK)
-    - [NLTK Book](http://www.nltk.org/book/)
-    - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
-  - scikit-learn
-    - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-
-## Probabilistic Programming
-  - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
-  - [Jupyter Notebook Viewer](http://nbviewer.jupyter.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Prologue/Prologue.ipynb)
-  - [Probabilistic Models of Cognition - 2nd Edition](https://probmods.org/)
-  - [SummerSchools – PPAML](http://ppaml.galois.com/wiki/wiki/SummerSchools)
-  - [Vikash Mansinghka on Probabilistic Programming for Augmented Intelligence — MIT Media Lab](https://www.media.mit.edu/videos/mansinghka-2016-03-15/)
-  - [The MIT Probabilistic Computing Project](http://probcomp.csail.mit.edu/readings/)
-  - [Picture: A Probabilistic Programming Language for Scene Perception](http://mrkulk.github.io/www_cvpr15/)
-  - [Welcome to CrossCat](http://probcomp.csail.mit.edu/crosscat/)
-  - [Venture -- a general-purpose probabilistic programming platform](http://probcomp.csail.mit.edu/venture/)
-  - [1512.05006v1.pdf](https://arxiv.org/pdf/1512.05006v1.pdf)
-  - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
-  - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
 
 ## Linked data bibliography
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
@@ -190,3 +169,24 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - World Health Organization. (2017a, February 6). International Classification of Diseases, Version 10. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10
   - World Health Organization. (2017b, February 6). International Classification of Diseases, Version 10 - Clinical Modification. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10CM
   - World Health Organization. (2017c, February 6). International Classification of Diseases, Version 10 - Procedure Coding System. NCBO BioPortal. http://bioportal.bioontology.org/ontologies/ICD10PCS
+
+## Natural Language Processing
+  - Natural Language Toolkit (NLTK)
+    - [NLTK Book](http://www.nltk.org/book/)
+    - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
+  - scikit-learn
+    - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+
+## Probabilistic Programming
+  - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
+  - [Jupyter Notebook Viewer](http://nbviewer.jupyter.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Prologue/Prologue.ipynb)
+  - [Probabilistic Models of Cognition - 2nd Edition](https://probmods.org/)
+  - [SummerSchools – PPAML](http://ppaml.galois.com/wiki/wiki/SummerSchools)
+  - [Vikash Mansinghka on Probabilistic Programming for Augmented Intelligence — MIT Media Lab](https://www.media.mit.edu/videos/mansinghka-2016-03-15/)
+  - [The MIT Probabilistic Computing Project](http://probcomp.csail.mit.edu/readings/)
+  - [Picture: A Probabilistic Programming Language for Scene Perception](http://mrkulk.github.io/www_cvpr15/)
+  - [Welcome to CrossCat](http://probcomp.csail.mit.edu/crosscat/)
+  - [Venture -- a general-purpose probabilistic programming platform](http://probcomp.csail.mit.edu/venture/)
+  - [1512.05006v1.pdf](https://arxiv.org/pdf/1512.05006v1.pdf)
+  - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
+  - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
