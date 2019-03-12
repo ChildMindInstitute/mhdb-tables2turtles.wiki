@@ -4,14 +4,15 @@
 * [Future considerations](#future-considerations)
 
 ## Database contents
-  - mental health disorders (DSM-5)
-  - mental health signs and symptoms (DSM-5)
-  - mental health assessment questions and questionnaires
-  - cognitive assessments
-  - technologies (apps, games, etc.)
-  - community initiatives and referral programs
-  - people/labs/institutes
-  - publications (via PubMed)
+  - Disorders (DSM-5)
+  - Indicators (signs, symptoms, behaviors)
+  - Dimensions (such as frequency)
+  - Technologies (sensors, apps, games, etc.)
+  - Questions (in mental health assessments)
+  - Responses (to mental health assessments)
+  - Tasks (performance-based assessments)
+  - Domains (cognitive/emotional categories)
+  - Publications (from PubMed)
 
 ## Goals
 
