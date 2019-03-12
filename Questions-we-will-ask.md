@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
-* [DiagnosesIndicators](#diagnoses_indicators) (DSM-5 disorders)
-* [DiagnosesSensors](#diagnosessensors) (DSM-5 disorders)
+  * [Diagnoses + Indicators](#diagnosesindicators) (DSM-5 disorders)
+  * [Diagnoses + Sensors](#diagnosessensors) (DSM-5 disorders)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
@@ -33,13 +33,13 @@
     - With what prevalence do which diagnoses cooccur?
     - How many scientific articles have been published on each diagnostic category?  
 
-### DiagnosesIndicators
+#### DiagnosesIndicators
   - A	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
   - B
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
 
-### DiagnosesSensors	 
+#### DiagnosesSensors	 
   - Which disorders could one diagnose based on sensor measures (of signs)?
   - How many disorder-specific technological products (apps, games, etc.) can we find? 
 
