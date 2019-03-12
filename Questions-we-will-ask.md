@@ -1,14 +1,14 @@
 ### Table of Contents
-* [Diagnoses (DSM-5 disorders)](#diagnoses)
-* [Indicators (signs/symptoms/behaviors)](#indicators)	
-* [Dimensions (such as frequency)](#dimensions)	
-* [Sensors (or other technologies)](#sensors)	
-* [Questions (mental health assessments)](#questions)	
+* [Diagnoses](#diagnoses) (DSM-5 disorders)
+* [Indicators](#indicators) (signs/symptoms/behaviors)	
+* [Dimensions](#dimensions) (such as frequency)	
+* [Sensors](#sensors) (or other technologies)	
+* [Questions](#questions) (mental health assessments)	
 * [Responses](#responses)	
-* [Tasks (performance-based assessments)](#tasks)	
+* [Tasks](#tasks) (performance-based assessments)	
 * [Publications](#publications)
 
-### Diagnoses (DSM-5 disorders)
+### Diagnoses
   - Indicators	
     - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
     - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
@@ -31,7 +31,7 @@
     - With what prevalence do which diagnoses cooccur?
     - How many scientific articles have been published on each diagnostic category?  
 
-### Indicators (signs/symptoms/behaviors)							
+### Indicators							
   - Indicators
     - Which symptoms map to which signs?
     - Which signs and which symptoms map to which behaviors?
@@ -61,7 +61,7 @@
     - Which symptoms have been studied longitudinally?
     - Which symptoms have been studied using ecological momentary assessments?
 
-### Dimensions (such as frequency)
+### Dimensions
   - Sensors	 
     -  Which dimensions can be measured by which technologies?
   - Questions	
@@ -73,7 +73,7 @@
   - Publications	
     - Has the effect of adding dimensions to questions in existing questionnaires been studied?
 
-### Sensors (or other technologies)
+### Sensors
   - Sensors	 
     - Which sensors are used in which technologies/products?
   - Questions	 
@@ -90,7 +90,7 @@
     - How many scientific articles have been published on each mental health technology?  
     - How many publications are there on a given mental health technology?
 
-### Questions (mental health assessments)
+### Questions
   - Questions	 
     - How much overlap is there across questionnaires?
   - Responses
@@ -110,7 +110,7 @@
   - Publications 
     - Can we find scientific articles on a given response-type in questionnaires?
 
-### Tasks (performance-based assessments)
+### Tasks
   - Tasks	
     - Which cognitive tasks belong to the same cognitive domain?
   - Publications 
