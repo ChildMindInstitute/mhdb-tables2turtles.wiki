@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [MHDB example](#mhdb-example)
+* [Example of MHDB](#mhdb-example)
 * [Linked data](#linked-data)
   * [learn](#learn)
   * [convert2rdf](#convert2rdf)
@@ -14,11 +14,11 @@
   * [graph analysis](#graph-analysis)
 * [Linked data interfaces](#interfaces)
 * [Linked data bibliography](#linked-data-bibliography)
-* [Text-based adventure games](#text-based-adventure-games)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
+* [Text-based adventure games](#text-based-adventure-games)
 
-## MHDB example
+## Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
   - [Example visual graph](http://54.210.58.138:7200/graphs-visualizations?saved=a5441e0e70924d7f9d5a5f03ec51aafe)
 
@@ -100,21 +100,6 @@
   - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
-## Text-based adventure games
-_Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
-  - _Colossal Cave Adventure_
-    - [_Colossal Cave Adventure_](http://www.amc.com/shows/halt-and-catch-fire/colossal-cave-adventure/landing)
-  - _Thy Dungeonman_
-    - [_Thy Dungeonman_](http://www.homestarrunner.com/dungeonman.html)
-    - [_Thy Dungeonman II_](http://www.videlectrix.com/thydungeonman2.html)
-    - [_Thy Dungeonman 3_](http://www.homestarrunner.com/dman3.html)
-  - _Hugo's House of Horrors_
-    - [_Hugo's House of Horrors_](https://archive.org/details/msdos_Hugos_House_of_Horrors_1990)
-    - [_Hugo 2: Whodunit?_](https://archive.org/details/Hugo2Whodunit)
-    - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
-  - _The Oregon Trail_
-    - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
-
 ## Linked data bibliography
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
   - The Apache Software Foundation. (2017a, February 8). Apache TinkerPop. http://tinkerpop.apache.org/
@@ -190,3 +175,18 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
   - [1512.05006v1.pdf](https://arxiv.org/pdf/1512.05006v1.pdf)
   - [Probabilistic Graphical Models 1: Representation | Coursera](https://www.coursera.org/learn/probabilistic-graphical-models)
   - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
+
+## Text-based adventure games
+_Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
+  - _Colossal Cave Adventure_
+    - [_Colossal Cave Adventure_](http://www.amc.com/shows/halt-and-catch-fire/colossal-cave-adventure/landing)
+  - _Thy Dungeonman_
+    - [_Thy Dungeonman_](http://www.homestarrunner.com/dungeonman.html)
+    - [_Thy Dungeonman II_](http://www.videlectrix.com/thydungeonman2.html)
+    - [_Thy Dungeonman 3_](http://www.homestarrunner.com/dman3.html)
+  - _Hugo's House of Horrors_
+    - [_Hugo's House of Horrors_](https://archive.org/details/msdos_Hugos_House_of_Horrors_1990)
+    - [_Hugo 2: Whodunit?_](https://archive.org/details/Hugo2Whodunit)
+    - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
+  - _The Oregon Trail_
+    - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
