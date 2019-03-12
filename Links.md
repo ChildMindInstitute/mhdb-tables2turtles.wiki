@@ -12,7 +12,7 @@
   * [rdf2web](#rdf2web)
   * [web2rdf](#web2rdf)
   * [graph analysis](#graph-analysis)
-* [Linked data interfaces](#interfaces)
+* [Linked data interfaces](#linked-data-interfaces)
 * [Linked data bibliography](#linked-data-bibliography)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
