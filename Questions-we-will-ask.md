@@ -1,11 +1,11 @@
 ### Table of Contents
 * [Diagnoses (DSM-5 disorders)](#diagnoses)
 * [Indicators (signs/symptoms/behaviors)](#indicators)	
-* Dimensions (such as frequency)	
+* [Dimensions (such as frequency)](#dimensions)	
 * [Sensors (or other technologies)](#sensors)	
 * [Questions (mental health assessments)](#questions)	
 * [Responses](#responses)	
-* [Tasks (performance-based tasks)](#tasks)	
+* [Tasks (performance-based assessments)](#tasks)	
 * [Publications](#publications)
 
 ### Diagnoses (DSM-5 disorders)
@@ -30,7 +30,7 @@
   - Publications
     - How many scientific articles have been published on each diagnostic category?  
 
-### Indicators (signs/symptoms/behaviors)								
+### Indicators (signs/symptoms/behaviors)							
   - Indicators
     - Which symptoms map to which signs?
     - Which signs and which symptoms map to which behaviors?
@@ -41,9 +41,11 @@
     - Which symptoms could be operationally measured by sensors?
     - Which products claim to measure which indicators?
   - Questions	 
+    - Which questions correspond to which DSM-5 indicators?
     - Which questions are indicator-specific?
     - Which symptoms can only be operationalized by self-report?
     - Which symptoms can only be inferred by a third party?
+    - How much overlap of indicators is there across questionnaires?
   - Responses	 
     - What pattern of responses map to which indicators?
     - Are patterns of responses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
@@ -54,25 +56,33 @@
     - Which indicators correspond to which cognitive/emotional domains?
   - Publications 
     - How many scientific articles have been published on each indicator?  
-	
-### Sensors (or other technologies)
-  - Dimensions	
+
+### Dimensions (such as frequency)
+  - Sensors	 
     -  Which dimensions can be measured by which technologies?
+  - Questions	
+    - What dimensions are covered by each question?
+  - Responses	
+    - If responses are given for more than one dimension, does dimension correlate with sensitivity and/or specificity of responses?
+  - Tasks	
+    - What dimensions are covered by each task?
+  - Publications	
+    - Has the effect of adding dimensions to questions in existing questionnaires been studied?
+
+### Sensors (or other technologies)
   - Sensors	 
     -  Which sensors are used by which technologies/products?
   - Questions	 
+    - Which questions can be answered by one or more sensors?
   - Responses	 
-  - Tasks	
-    -  Which cognitive domains can be measured by technology?
+    - What pattern of responses correlate with which sensors?
+  - Tasks
+    - Which sensors are used for which digital performance-based tasks?
+    - Which cognitive/emotional domains can be measured by which technologies?
   - Publications 
+    - How many scientific articles have been published on each mental health technology?  
 
 ### Questions (mental health assessments)
-  - Indicators	
-    - Which DSM-5 symptoms do existing questionnaires cover?
-    - How much overlap in symptom coverage across questionnaires?
-  - Dimensions	
-    - What dimensions are covered by each question?
-    - What do questions that cover the same dimension have in common?
   - Sensors	 
     - What combinations of questions and sensors can provide different kinds of information about the same symptom or phenomenon?
     - For which questions can a sensor provide more information?
@@ -94,8 +104,6 @@
     - How well do responses to questions about the same symptom correspond to one another?
     - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and symptoms?
     - Do demographic factors (age, sex, etc.) affect the correlation between responses and symptoms?
-  - Dimensions	
-    - If responses are given for more than one dimension, does dimension correlate with sensitivity and/or specificity of responses?
   - Sensors	 
     - Where sensors and questions attempt to measure the same information, how well do the measurements agree?	
   - Questions	 
@@ -104,7 +112,7 @@
   - Tasks	
   - Publications 
 
-#### Tasks (performance-based tasks or cognitive domains)
+#### Tasks (performance-based assessments)
   - Diagnoses	
   - Indicators	
   - Dimensions	
@@ -127,9 +135,6 @@
   - Indicators	
     - Which symptoms have been studied longitudinally?
     - Which symptoms have been studied using EMAs?
-  - Dimensions	
-    - Has the effect of adding dimensions to questions in existing questionnaires been studied?
-    - Has the effect of adding dimensions to neutralized questions been studied?
   - Sensors	 
     - How many products are included in publications/have publications on them?
   - Questions	 
