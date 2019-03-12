@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Example of MHDB](#mhdb-example)
+* [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
   * [learn](#learn)
   * [convert2rdf](#convert2rdf)
