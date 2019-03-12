@@ -1,68 +1,72 @@
 # Questions we will be able to ask the database
-  - Diagnoses (from the DSM-5)
+  - [Diagnoses (DSM-5 disorders)](#diagnoses)
   - [Indicators (signs/symptoms/behaviors)](#indicators)	
   - Dimensions (such as frequency)	
   - [Sensors (or other technologies)](#sensors)	
-  - [Questions](#questions)	
+  - [Questions (mental health assessments)](#questions)	
   - [Responses](#responses)	
-  - [Tasks (performance-based tasks or cognitive domains)](#tasks)	
+  - [Tasks (performance-based tasks)](#tasks)	
   - [Publications](#publications)
 
-### Indicators (signs/symptoms/behaviors)								
-  - Diagnoses	
-    - Which diagnoses have completely unique sets of indicators and which indicators occur only once?
-    - Which diagnoses share indicators and which indicators are shared across diagnoses?
+### Diagnoses (DSM-5 disorders)
   - Indicators	
+    - Which diagnoses have completely unique sets of indicators and which indicators are disorder-specific?
+    - Which diagnoses share one or more indicators and which indicators are shared across diagnoses?
+  - Sensors	 
+    - Which disorders could one diagnose based on sensor measures (of signs)?
+    - How many disorder-specific technological products (apps, games, etc.) can we find? 
+  - Questions	 
+    - Which questions are disorder-specific?
+    - Which questions are shared across disorder-specific questionnaires?
+  - Responses	 
+    - Which disorders could one diagnose based on a single response?
+    - Which disorders could one diagnose based on a specific pattern of responses?
+    - Are diagnoses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
+    - Are diagnoses correlated with demographic factors (age, sex, etc.)?
+  - Tasks
+    - Which performance-based tasks are considered disorder-specific?
+    - Which disorders could one diagnose based on one or more tasks?
+    - Which disorders correspond to which cognitive/emotional domains?
+  - Publications
+    - How many scientific articles have been published on each diagnostic category?  
+
+### Indicators (signs/symptoms/behaviors)								
+  - Indicators
     - Which symptoms map to which signs?
     - Which signs and which symptoms map to which behaviors?
   - Dimensions	
     - Which dimensions are relevant to each indicator?						
   - Sensors	 
-  - Questions	 
-  - Responses	 
-  - Tasks	
-    - How many symptoms map to cognitive domains?
-    - How many symptoms can be measured by cognitive tasks?
-  - Publications 
-	
-### Sensors (or other technologies)
-  - Diagnoses	
-    - Which disorders are defined by signs such that a diagnosis could be made on the basis of sensors?
-    - Does a given pattern of measurements predict a diagnosis?
-    - Which claims relate to products and diagnoses?
-  - Indicators	
-    - Which disorders are defined by signs such that a diagnosis could be made on the basis of sensors?
-    - Which signs map to sensor-based measures?
-    - How are sensor-based measures that are collected in HBN mapped to signs or symptoms?
+    - Which signs could one measure with which sensors?
     - Which symptoms could be operationally measured by sensors?
+    - Which products claim to measure which indicators?
+  - Questions	 
+    - Which questions are indicator-specific?
     - Which symptoms can only be operationalized by self-report?
     - Which symptoms can only be inferred by a third party?
-    - Which relevant products can we find? 
-    - Which signs or symptoms are covered by products?
-    - Which claims relate to linking sensors and measures to behaviors, physical and mental states?
+  - Responses	 
+    - What pattern of responses map to which indicators?
+    - Are patterns of responses correlated with who is the respondent (self, parent, teacher, peer. etc.)?
+    - Are patterns of responses correlated with demographic factors (age, sex, etc.)?
+  - Tasks	
+    - Which indicators can be measured by performance-based tasks?
+    - Which performance-based tasks are considered indicator-specific?
+    - Which indicators correspond to which cognitive/emotional domains?
+  - Publications 
+    - How many scientific articles have been published on each indicator?  
+	
+### Sensors (or other technologies)
   - Dimensions	
     -  Which dimensions can be measured by which technologies?
   - Sensors	 
-    -  What sensors are used by what technologies?
-    -  Which technologies use this sensor?
-    -  Which projects/technologies address this measure?
-    -  Which projects address/measure this mental state/physical state/behavior?
-    -  Which projects address this category?
-    -  What are common between these projects in terms of sensors, measures, categories?
+    -  Which sensors are used by which technologies/products?
   - Questions	 
   - Responses	 
   - Tasks	
     -  Which cognitive domains can be measured by technology?
   - Publications 
 
-### Questions
-  - Diagnoses	
-    - Which questionnaires correspond with each disorder?
-    - Which questions correspond specifically to a given disorder?
-    - Which disorders share questionnaires?
-    - Which questionnaires share disorders?
-    - Which questionnaires are disorder-specific?
-    - Does answer-type predict diagnosis (instrumentation bias)?
+### Questions (mental health assessments)
   - Indicators	
     - Which DSM-5 symptoms do existing questionnaires cover?
     - How much overlap in symptom coverage across questionnaires?
@@ -85,11 +89,7 @@
   - Tasks	
   - Publications 
 
-### Answers
-  - Diagnoses	
-    - Does a given pattern of answers predict a diagnosis?
-    - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and diagnoses?
-    - Do demographic factors (age, sex, etc.) affect the correlation between responses and diagnoses?
+### Responses
   - Indicators	
     - How well do responses to questions about the same symptom correspond to one another?
     - Does the relative identity of the respondent (self, parent, teacher, peer. etc.) affect the correlation between responses and symptoms?
@@ -106,7 +106,6 @@
 
 #### Tasks (performance-based tasks or cognitive domains)
   - Diagnoses	
-    - Which cognitive tasks correspond to disorders?
   - Indicators	
   - Dimensions	
   - Sensors	 
