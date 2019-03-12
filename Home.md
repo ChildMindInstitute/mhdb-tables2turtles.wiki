@@ -4,9 +4,9 @@
 * [Future considerations](#future-considerations)
 
 ## Database contents
-  - Disorders (DSM-5)
-  - Indicators (signs, symptoms, behaviors)
-  - Dimensions (such as frequency)
+  - Disorders (from the DSM-5)
+  - Indicators (signs and symptoms from the DSM-5, behaviors)
+  - Dimensions (frequency, duration, intensity, etc.)
   - Technologies (sensors, apps, games, etc.)
   - Questions (in mental health assessments)
   - Responses (to mental health assessments)
