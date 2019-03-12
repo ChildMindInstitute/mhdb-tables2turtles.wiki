@@ -1,3 +1,6 @@
+* [rdfs:subClassOf vs. skos:broader](#subClassOf)
+* [RDF vs. property graphs](#rdf-vs-property-graphs)
+
 ### rdfs:subClassOf vs. skos:broader
 Generally speaking, skos:Concepts are definitional abstract concepts whereas rdfs:Classes are the classes of actualized concepts. For the most part, rdfs:Classes and their relationships are what we want.
 
