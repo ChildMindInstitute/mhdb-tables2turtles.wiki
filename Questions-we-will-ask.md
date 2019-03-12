@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Diagnoses](#diagnoses) (DSM-5 disorders)
-* [DiagnosesIndicators](#diagnoses-and-indicators) (DSM-5 disorders)
-* [DiagnosesSensors](#diagnoses-and-sensors) (DSM-5 disorders)
+* [DiagnosesIndicators](#diagnosesindicators) (DSM-5 disorders)
+* [DiagnosesSensors](#diagnosessensors) (DSM-5 disorders)
 * [Indicators](#indicators) (signs/symptoms/behaviors)	
 * [Dimensions](#dimensions) (such as frequency)	
 * [Sensors](#sensors) (or other technologies)	
