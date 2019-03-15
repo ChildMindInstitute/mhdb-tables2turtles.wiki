@@ -17,6 +17,7 @@
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
 * [Text-based adventure games](#text-based-adventure-games)
+* [Child Mind Institute's Symptom checker](#symptom-checker)
 
 ### Example of MHDB
   - [Preview mhdb so far](http://54.210.58.138:7200)
@@ -192,3 +193,6 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
     - [_Hugo III: Jungle of Doom_](https://archive.org/details/HugoIiiJungleOfDoom)
   - _The Oregon Trail_
     - [_The Oregon Trail_](https://archive.org/details/msdos_Oregon_Trail_The_1990)
+
+### Child Mind Institute's Symptom checker
+[Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
