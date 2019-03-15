@@ -177,6 +177,8 @@
   - [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/)
 
 ### Text-based adventure games
+[_Children's Mental Health Choose Your Own Adventure_](https://curtpw.github.io/cyoa-mentalhealth/)
+
 _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fiction)
   - _Colossal Cave Adventure_
     - [_Colossal Cave Adventure_](http://www.amc.com/shows/halt-and-catch-fire/colossal-cave-adventure/landing)
