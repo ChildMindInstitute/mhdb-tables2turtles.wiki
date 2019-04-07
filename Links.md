@@ -42,7 +42,6 @@
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data and improving it
     - [on GitHub](https://github.com/OpenRefine/OpenRefine)
     - [RDF extension (fork, 2017)](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0)
-  - Using LOD Refine to transform tabular relations to property/predicate graph relations [YouTube](https://www.youtube.com/watch?v=UsbDUzizpCU)
   - [Any23](https://any23.apache.org/index.html)
   - [Karma](https://github.com/usc-isi-i2/Web-Karma)
   - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
