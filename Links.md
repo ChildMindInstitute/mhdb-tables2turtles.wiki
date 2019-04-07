@@ -3,7 +3,7 @@
 * [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
   * [learn](#learn)
-  * [convert2rdf](#convert2rdf)
+  * [convert to rdf](#convert2rdf)
   * [query](#query)
   * [rdf tools](#rdf_tools)
   * [vocabularies](#vocabularies)
