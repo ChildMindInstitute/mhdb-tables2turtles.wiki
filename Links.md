@@ -9,8 +9,8 @@
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
-  * [rdf2web](#rdf2web)
-  * [web2rdf](#web2rdf)
+  * [rdf->web](#rdf2web)
+  * [web->rdf](#web2rdf)
   * [graph analysis](#graph-analysis)
 * [Linked data interfaces](#linked-data-interfaces)
 * [Linked data bibliography](#linked-data-bibliography)
@@ -81,7 +81,7 @@
 #### reasoners
   - [List of Reasoners | OWL research at the University of Manchester](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
 
-#### rdf2web
+#### rdf->web
   - [PURL Administration](https://archive.org/services/purl/)
   - [Callimachus Documentation](http://callimachusproject.org/documentation.xhtml?view)
   - [Welcome - the Datahub](https://datahub.io/)
@@ -89,7 +89,7 @@
   - [specgen/specgen: My modified, extended and more generalized version of Danbri‘s SpecGen version 5\. My SpecGen version 6 is able to generate a XHTML+RDFa ontology specification with common concepts and properties based on OWL, RDFS and RDF, and parse the](https://github.com/specgen/specgen)
   - [Solid](https://github.com/solid/)
 
-#### web2rdf
+#### web->rdf
   - [URIBurner](http://linkeddata.uriburner.com/)
 
 #### graph analysis
