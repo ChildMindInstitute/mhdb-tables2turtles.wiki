@@ -40,8 +40,7 @@
 #### convert to rdf
   - [Alternative Tabular to RDF converters · timrdf/csv2rdf4lod-automation Wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data and improving it
-    - [on GitHub](https://github.com/OpenRefine/OpenRefine)
-    - [RDF extension (fork, 2017)](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0)
+    - Problem: [RDF extension](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0) (2017 fork) not in sync
   - [Any23](https://any23.apache.org/index.html)
   - [Karma](https://github.com/usc-isi-i2/Web-Karma)
   - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
