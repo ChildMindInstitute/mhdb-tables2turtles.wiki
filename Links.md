@@ -43,11 +43,14 @@
     - [on GitHub](https://github.com/OpenRefine/OpenRefine)
   - Using LOD Refine to transform tabular relations to property/predicate graph relations [YouTube](https://www.youtube.com/watch?v=UsbDUzizpCU)
   - [Annotator | NCBO BioPortal](https://bioportal.bioontology.org/annotator)
+  - [Any23](https://any23.apache.org/index.html)
+  - [Karma](https://github.com/usc-isi-i2/Web-Karma)
   - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
   - [LinkedPipes](https://linkedpipes.com/)
   - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/)
   - [Spread2RDF (CLI 2014)](https://github.com/marcelotto/spread2rdf)
   - [TabLinker](https://github.com/Data2Semantics/TabLinker)
+  - [SETLr](https://github.com/tetherless-world/setlr/wiki/SETLr-Tutorial)
 
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
