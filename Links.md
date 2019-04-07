@@ -37,12 +37,17 @@
   - [Protégé](http://protege.stanford.edu/)
   - [GraphDB](http://graphdb.ontotext.com/)
 
-#### convert2rdf
+#### convert to rdf
   - [Alternative Tabular to RDF converters · timrdf/csv2rdf4lod-automation Wiki](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data and improving it
     - [on GitHub](https://github.com/OpenRefine/OpenRefine)
   - Using LOD Refine to transform tabular relations to property/predicate graph relations [YouTube](https://www.youtube.com/watch?v=UsbDUzizpCU)
   - [Annotator | NCBO BioPortal](https://bioportal.bioontology.org/annotator)
+  - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
+  - [LinkedPipes](https://linkedpipes.com/)
+  - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/)
+  - [Spread2RDF (CLI 2014)](https://github.com/marcelotto/spread2rdf)
+  - [TabLinker](https://github.com/Data2Semantics/TabLinker)
 
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
