@@ -44,7 +44,7 @@
   - [Any23](https://any23.apache.org/index.html)
   - [Karma](https://github.com/usc-isi-i2/Web-Karma)
   - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
-  - [LinkedPipes](https://linkedpipes.com/)
+  - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
   - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/)
   - [Spread2RDF (CLI 2014)](https://github.com/marcelotto/spread2rdf)
   - [TabLinker](https://github.com/Data2Semantics/TabLinker)
