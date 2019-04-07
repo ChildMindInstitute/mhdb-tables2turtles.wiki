@@ -43,10 +43,9 @@
   - [Karma](https://github.com/usc-isi-i2/Web-Karma)
   - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
   - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
-  - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/)
-  - [Spread2RDF (CLI 2014)](https://github.com/marcelotto/spread2rdf)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data and improving it
     - Problem: [RDF extension](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0) (2017 fork) not in sync
+  - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/): works as a part of VocBench/SemanticTurkey, but I couldn't build SemanticTurkey with Maven; [Spread2RDF (2014)](https://github.com/marcelotto/spread2rdf)
   - [SETLr: Semantic Extract, Transform and Load-er](https://github.com/tetherless-world/setlr/wiki/SETLr-Tutorial): write and run a script using the JSON-LD Template (JSLDT) language for what appears to be simple tables with predicates for column headers
 
 #### query
