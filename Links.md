@@ -47,11 +47,9 @@
 #### convert to rdf
 
 #### rdf tools
-  - convert to RDF:
+  - convert to RDF ([list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)):
     - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
     - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
-    - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
-    - [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - [Validata: RDF Validator](https://www.w3.org/2015/03/ShExValidata/)
   - [RDFLib/rdflib: RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.](https://github.com/RDFLib/rdflib)
   - [lambdamusic/Ontospy: Python toolkit for inspecting linked data knowledge models AKA ontologies or vocabularies.](https://github.com/lambdamusic/Ontospy)
