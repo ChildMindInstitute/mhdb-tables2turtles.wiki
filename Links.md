@@ -39,8 +39,8 @@
 
 #### convert to rdf
   - [List of tabular to RDF converters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - [Karma](https://github.com/usc-isi-i2/Web-Karma)
-  - [OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html)
+  - [Karma](https://github.com/usc-isi-i2/Web-Karma): information integration tool to quickly and easily integrate data from a variety of data sources
+  - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine and integrated in the GraphDB Workbench
   - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data
     - Problem: [RDF extension](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0) not in sync
