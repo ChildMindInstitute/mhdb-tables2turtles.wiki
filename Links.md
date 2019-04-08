@@ -39,12 +39,12 @@
 
 #### convert to rdf
   - [List of tabular to RDF converters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - [Karma](https://github.com/usc-isi-i2/Web-Karma): information integration tool to quickly and easily integrate data from a variety of data sources
-  - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine and integrated in the GraphDB Workbench
+  - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
+  - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
   - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
   - [OpenRefine](http://openrefine.org/): free, open source tool for working with messy data
     - Problem: [RDF extension](https://github.com/stkenny/grefine-rdf-extension/tree/9fd2005aa2b5570f54db32dc00287acffeb9b2a0) not in sync
-  - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/): works as a part of VocBench/SemanticTurkey, but I couldn't build SemanticTurkey with Maven on macos; [Spread2RDF (2014)](https://github.com/marcelotto/spread2rdf)
+  - [Sheet2RDF](http://art.uniroma2.it/sheet2rdf/): works as a part of VocBench/SemanticTurkey; [Spread2RDF (2014)](https://github.com/marcelotto/spread2rdf)
   - [SETLr: Semantic Extract, Transform and Load-er](https://github.com/tetherless-world/setlr/wiki/SETLr-Tutorial): write and run a script using the JSON-LD Template (JSLDT) language for what appears to be simple tables with predicates for column headers
   - [Any23](https://any23.apache.org/): extract RDF from web documents
 
