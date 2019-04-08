@@ -4,7 +4,7 @@
 * [Linked data](#linked-data)
   * [learn](#learn)
   * [query](#query)
-  * [rdf tools](#rdf_tools)
+  * [rdf tools](#rdf-tools)
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
