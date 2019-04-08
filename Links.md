@@ -5,11 +5,11 @@
   * [learn](#learn)
   * [query](#query)
   * [rdf tools](#rdf-tools)
+  * [rdf-to-web](#rdf-to-web)
+  * [web-to-rdf](#web-to-rdf)
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
-  * [rdf-to-web](#rdf-to-web)
-  * [web-to-rdf](#web-to-rdf)
   * [graph analysis](#graph-analysis)
 * [Linked data interfaces](#linked-data-interfaces)
 * [Linked data bibliography](#linked-data-bibliography)
@@ -46,13 +46,21 @@
     - Indexing for more forgiving search term capabilities; used in Linked Canvas
 
 #### rdf tools
-  - [convert tables to RDF](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-    - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
-    - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
-    - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
   - [Validata: RDF Validator](https://www.w3.org/2015/03/ShExValidata/)
   - [RDFLib/rdflib: RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.](https://github.com/RDFLib/rdflib)
   - [lambdamusic/Ontospy: Python toolkit for inspecting linked data knowledge models AKA ontologies or vocabularies.](https://github.com/lambdamusic/Ontospy)
+  - [convert to rdf](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
+    - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
+    - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
+    - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
+
+#### rdf to web
+  - [PURL Administration](https://archive.org/services/purl/)
+  - [Callimachus Documentation](http://callimachusproject.org/documentation.xhtml?view)
+  - [Welcome - the Datahub](https://datahub.io/)
+  - [essepuntato/LODE: Live OWL Documentation Environment, to convert OWL ontologies into HTML human-readable pages.](https://github.com/essepuntato/LODE)
+  - [specgen/specgen: My modified, extended and more generalized version of Danbri‘s SpecGen version 5\. My SpecGen version 6 is able to generate a XHTML+RDFa ontology specification with common concepts and properties based on OWL, RDFS and RDF, and parse the](https://github.com/specgen/specgen)
+  - [Solid](https://github.com/solid/)
 
 #### vocabularies
   - [LODStats - 2593 Vocabularies](http://stats.lod2.eu/vocabularies)
@@ -72,17 +80,6 @@
 
 #### reasoners
   - [List of Reasoners | OWL research at the University of Manchester](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
-
-#### rdf to web
-  - [PURL Administration](https://archive.org/services/purl/)
-  - [Callimachus Documentation](http://callimachusproject.org/documentation.xhtml?view)
-  - [Welcome - the Datahub](https://datahub.io/)
-  - [essepuntato/LODE: Live OWL Documentation Environment, to convert OWL ontologies into HTML human-readable pages.](https://github.com/essepuntato/LODE)
-  - [specgen/specgen: My modified, extended and more generalized version of Danbri‘s SpecGen version 5\. My SpecGen version 6 is able to generate a XHTML+RDFa ontology specification with common concepts and properties based on OWL, RDFS and RDF, and parse the](https://github.com/specgen/specgen)
-  - [Solid](https://github.com/solid/)
-
-#### web to rdf
-  - [URIBurner](http://linkeddata.uriburner.com/)
 
 #### graph analysis
   - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
