@@ -3,7 +3,6 @@
 * [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
   * [learn](#learn)
-  * [convert to rdf](#convert2rdf)
   * [query](#query)
   * [rdf tools](#rdf_tools)
   * [vocabularies](#vocabularies)
@@ -37,12 +36,6 @@
   - [Protégé](http://protege.stanford.edu/)
   - [GraphDB](http://graphdb.ontotext.com/)
 
-#### convert to rdf
-  - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
-  - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
-  - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
-  - [List of other tabular to RDF converters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
   - [Query repository · bio2rdf/bio2rdf-scripts Wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
@@ -53,6 +46,11 @@
     - Indexing for more forgiving search term capabilities; used in Linked Canvas
 
 #### rdf tools
+#### convert to rdf
+  - [Table to RDF converters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
+    - [Karma](https://github.com/usc-isi-i2/Web-Karma): tool to quickly and easily integrate data from a variety of data sources
+    - [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html): data transformation tool based on OpenRefine
+    - [ETL: Extract Transform Load for Linked Data](https://etl.linkedpipes.com/)
   - [Validata: RDF Validator](https://www.w3.org/2015/03/ShExValidata/)
   - [RDFLib/rdflib: RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.](https://github.com/RDFLib/rdflib)
   - [lambdamusic/Ontospy: Python toolkit for inspecting linked data knowledge models AKA ontologies or vocabularies.](https://github.com/lambdamusic/Ontospy)
