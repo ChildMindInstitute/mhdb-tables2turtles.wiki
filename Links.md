@@ -6,7 +6,6 @@
   * [query](#query)
   * [rdf tools](#rdf-tools)
   * [rdf-to-web](#rdf-to-web)
-  * [web-to-rdf](#web-to-rdf)
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
