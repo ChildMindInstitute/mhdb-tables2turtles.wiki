@@ -153,6 +153,7 @@
     - [Natural Language Toolkit — NLTK 3.2.4 documentation](http://www.nltk.org/)
   - scikit-learn
     - [Working With Text Data &#8212; scikit-learn 0.18.1 documentation](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+  - [FRED](http://wit.istc.cnr.it/stlab-tools/fred/demo/): tool for automatically producing RDF/OWL ontologies and linked data from natural language sentences
 
 ### Probabilistic Programming
   - [Probabilistic Programming](http://probabilistic-programming.org/wiki/Home)
