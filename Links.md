@@ -37,12 +37,9 @@
 
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
-  - [Query repository · bio2rdf/bio2rdf-scripts Wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
   - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
-  - [Watson Semantic Web Search](http://watson.kmi.open.ac.uk/WatsonWUI/)
-  - [Sparklis](http://www.irisa.fr/LIS/ferre/sparklis/)
-  - [Apache Solr](http://lucene.apache.org/solr/)
-    - Indexing for more forgiving search term capabilities; used in Linked Canvas
+  - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
+  - [Example bio2rdf queries](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
 
 #### rdf tools
   - convert to RDF with [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html) and [other tools](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
