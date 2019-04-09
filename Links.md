@@ -3,6 +3,7 @@
 * [Example of MHDB](#example-of-mhdb)
 * [Linked data](#linked-data)
   * [learn](#learn)
+  * [multi-purpose](#multi-purpose)
   * [query](#query)
   * [rdf tools](#rdf-tools)
   * [rdf-to-web](#rdf-to-web)
