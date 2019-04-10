@@ -26,7 +26,7 @@
 ### Linked data
 
 #### learn
-  - [EUCLID: EdUcational Curriculum for the usage of LInked Data](http://www.euclid-project.eu/index.html)
+  - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
   - [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/#htoc10)
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
@@ -38,13 +38,13 @@
 
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
-  - Example queries: [bio2rdf scripts](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
+  - [bio2rdf query repository](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
   - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
   - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
   - RDF converters: [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html) or [other tools](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - [Validata](https://www.w3.org/2015/03/ShExValidata/): RDF Validator
+  - RDF validator: [Validata](https://www.w3.org/2015/03/ShExValidata/)
   - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
   - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
