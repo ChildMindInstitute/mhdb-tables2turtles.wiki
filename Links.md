@@ -6,7 +6,7 @@
   * [multi-purpose](#multi-purpose)
   * [query](#query)
   * [rdf tools](#rdf-tools)
-  * [rdf-online](#rdf-online)
+  * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
