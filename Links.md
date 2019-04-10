@@ -62,14 +62,12 @@
   - [BioPortal Annotator](https://bioportal.bioontology.org/annotator): annotate biomedical text from BioPortal ontologies
   - [LODStats](http://lodstats.aksw.org/): comprehensive statistics about RDF datasets
 
-#### ontologies
-  - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
+#### ontologies and reasoners
   - [BioPortal Ontology Browser](https://bioportal.bioontology.org/ontologies)
   - [Bioportal Ontology Recommender](https://bioportal.bioontology.org/recommender)
   - [Ontobee: MF](http://www.ontobee.org): primarily biology ontologies
   - [Bio2RDF](http://download.bio2rdf.org/files/release/3/release.html) biology ontologies, including [PubMed](http://download.bio2rdf.org/files/release/3/pubmed/pubmed.html)
-
-#### reasoners
+  - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
   - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
 
 #### graph analysis
