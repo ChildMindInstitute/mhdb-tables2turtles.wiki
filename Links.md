@@ -38,15 +38,15 @@
 
 #### query
   - [SPARQL by Example: The Cheat Sheet](http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf)
-  - Example [bio2rdf queries](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
+  - Example queries: [bio2rdf scripts](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Query-repository)
   - [Virtuoso SPARQL Query Editor](http://lod.openlinksw.com/sparql/)
   - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
   - convert to RDF with [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html) or [other tools](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - [Validata: RDF Validator](https://www.w3.org/2015/03/ShExValidata/)
-  - [RDFLib/rdflib: RDFLib is a Python library for working with RDF, a simple yet powerful language for representing information.](https://github.com/RDFLib/rdflib)
-  - [lambdamusic/Ontospy: Python toolkit for inspecting linked data knowledge models AKA ontologies or vocabularies.](https://github.com/lambdamusic/Ontospy)
+  - RDF Validator: [Validata](https://www.w3.org/2015/03/ShExValidata/)
+  - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
+  - [lambdamusic/Ontospy](https://github.com/lambdamusic/Ontospy): Python toolkit for inspecting linked data ontologies or vocabularies
 
 #### rdf to web
   - [PURL Administration](https://archive.org/services/purl/)
