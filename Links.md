@@ -43,10 +43,10 @@
   - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
-  - convert to RDF with [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html) or [other tools](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
-  - RDF Validator: [Validata](https://www.w3.org/2015/03/ShExValidata/)
+  - RDF converters: [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html) or [other tools](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
+  - [Validata](https://www.w3.org/2015/03/ShExValidata/): RDF Validator
   - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
-  - [lambdamusic/Ontospy](https://github.com/lambdamusic/Ontospy): Python toolkit for inspecting linked data ontologies or vocabularies
+  - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
 #### rdf to web
   - [PURL Administration](https://archive.org/services/purl/)
