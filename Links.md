@@ -8,7 +8,7 @@
   * [rdf tools](#rdf-tools)
   * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
-  * [ontologies](#ontologies)
+  * [ontologies and reasoners](#ontologies-and-reasoners)
   * [reasoners](#reasoners)
   * [graph analysis](#graph-analysis)
 * [Linked data interfaces](#linked-data-interfaces)
