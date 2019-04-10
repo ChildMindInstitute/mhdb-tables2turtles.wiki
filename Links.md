@@ -55,12 +55,12 @@
   - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
 
 #### vocabularies
-  - [LODStats - 2593 Vocabularies](http://stats.lod2.eu/vocabularies)
   - [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/)
-  - [namespace lookup for RDF developers | prefix.cc](http://prefix.cc/)
-  - [sameAs](http://sameas.org/)
-  - [Annotator | NCBO BioPortal](https://bioportal.bioontology.org/annotator)
-  - [Search | NCBO BioPortal](https://bioportal.bioontology.org/search)
+  - [Prefix.cc](http://prefix.cc/): namespace lookup for RDF developers
+  - [sameAs](http://sameas.org/): find coreferences between different datasets
+  - [Search BioPortal](https://bioportal.bioontology.org/search): find terms in BioPortal ontologies 
+  - [BioPortal Annotator](https://bioportal.bioontology.org/annotator): annotate biomedical text from BioPortal ontologies
+  - [LODStats](http://lodstats.aksw.org/): comprehensive statistics about RDF datasets
 
 #### ontologies
   - [PAV ― Provenance, Authoring and Versioning](http://pav-ontology.github.io/pav/)
