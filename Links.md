@@ -11,8 +11,8 @@
   * [ontologies and reasoners](#ontologies-and-reasoners)
   * [reasoners](#reasoners)
   * [graph analysis](#graph-analysis)
-* [Linked data interfaces](#linked-data-interfaces)
-* [Linked data bibliography](#linked-data-bibliography)
+  * [linked data interfaces](#linked-data-interfaces)
+  * [linked data bibliography](#linked-data-bibliography)
 * [Natural Language Processing](#natural-language-processing)
 * [Probabilistic Programming](#probabilistic-programming)
 * [Text-based adventure games](#text-based-adventure-games)
@@ -75,7 +75,7 @@
   - [Stackoverflow answer #2](http://stackoverflow.com/questions/21377233/titan-vertex-centric-indices-vs-neo4j-labels): “RDF stores sort in this manner as well -- via spog pairings”
   - graph analysis “[use cases](http://www.vldb.org/pvldb/vol8/p1880-abdelaziz.pdf)”
 
-### Linked data interfaces
+#### linked data interfaces
   - [ResearchSpace](https://public.researchspace.org/resource/Start)
     - Open-source interactive linked data browser from the British Museum with funding from the Andrew W. Mellon Foundation
     - [on GitHub](https://github.com/researchspace/researchspace)
@@ -85,7 +85,7 @@
   - [WikiData](https://www.wikidata.org/wiki/Wikidata:Introduction)
   - [Reasonator](https://tools.wmflabs.org/reasonator/)
 
-### Linked data bibliography
+#### linked data bibliography
   - Alocci, D., Mariethoz, J., Horlacher, O., Bolleman, J. T., Campbell, M. P., & Lisacek, F. (2015). Property Graph vs RDF Triple Store: A Comparison on Glycan Substructure Search. PLOS ONE, 10(12), e0144578. https://doi.org/10.1371/journal.pone.0144578
   - The Apache Software Foundation. (2017a, February 8). Apache TinkerPop. http://tinkerpop.apache.org/
   - The Apache Software Foundation. (2017b, February 8). TinkerPop3 Documentation. http://tinkerpop.apache.org/docs/current/reference/
