@@ -6,7 +6,7 @@
   * [multi-purpose](#multi-purpose)
   * [query](#query)
   * [rdf tools](#rdf-tools)
-  * [rdf-to-web](#rdf-to-web)
+  * [rdf-online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies](#ontologies)
   * [reasoners](#reasoners)
@@ -48,13 +48,11 @@
   - [RDFLib/rdflib](https://github.com/RDFLib/rdflib): Python library for working with RDF
   - [Ontospy](https://lambdamusic.github.io/Ontospy/): Python library and CLI for inspecting and visualizing RDF models
 
-#### rdf to web
-  - [PURL Administration](https://archive.org/services/purl/)
-  - [Callimachus Documentation](http://callimachusproject.org/documentation.xhtml?view)
-  - [Welcome - the Datahub](https://datahub.io/)
-  - [essepuntato/LODE: Live OWL Documentation Environment, to convert OWL ontologies into HTML human-readable pages.](https://github.com/essepuntato/LODE)
-  - [specgen/specgen: My modified, extended and more generalized version of Danbri‘s SpecGen version 5\. My SpecGen version 6 is able to generate a XHTML+RDFa ontology specification with common concepts and properties based on OWL, RDFS and RDF, and parse the](https://github.com/specgen/specgen)
-  - [Solid](https://github.com/solid/)
+#### rdf online
+  - [Datahub](https://datahub.io/): find, share, and publish data
+  - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
+  - [PURL](https://archive.org/services/purl/): create persistent URLs
+  - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
 
 #### vocabularies
   - [LODStats - 2593 Vocabularies](http://stats.lod2.eu/vocabularies)
@@ -73,7 +71,7 @@
   - [Bio2RDF v2.7a](http://bio2rdf.org/)
 
 #### reasoners
-  - [List of Reasoners | OWL research at the University of Manchester](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
+  - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
 
 #### graph analysis
   - [Titan blog example](https://www.datastax.com/dev/blog/a-solution-to-the-supernode-problem)
