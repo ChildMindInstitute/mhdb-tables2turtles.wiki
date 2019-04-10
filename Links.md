@@ -63,12 +63,11 @@
   - [LODStats](http://lodstats.aksw.org/): comprehensive statistics about RDF datasets
 
 #### ontologies
-  - [PAV ― Provenance, Authoring and Versioning](http://pav-ontology.github.io/pav/)
-  - [Protege](http://protege.stanford.edu/)
+  - [PAV](http://pav-ontology.github.io/pav/): lightweight ontology for tracking Provenance, Authoring and Versioning
   - [BioPortal Ontology Browser](https://bioportal.bioontology.org/ontologies)
   - [Bioportal Ontology Recommender](https://bioportal.bioontology.org/recommender)
-  - [Ontobee: MF](http://www.ontobee.org/ontology/MF?iri=http://purl.obolibrary.org/obo/NBO_0000015)
-  - [Bio2RDF v2.7a](http://bio2rdf.org/)
+  - [Ontobee: MF](http://www.ontobee.org): primarily biology ontologies
+  - [Bio2RDF](http://download.bio2rdf.org/files/release/3/release.html) biology ontologies, including [PubMed](http://download.bio2rdf.org/files/release/3/pubmed/pubmed.html)
 
 #### reasoners
   - [List of Reasoners](http://owl.cs.manchester.ac.uk/tools/list-of-reasoners/)
