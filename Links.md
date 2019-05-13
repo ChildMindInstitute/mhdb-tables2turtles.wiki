@@ -53,6 +53,7 @@
   - [Datahub](https://datahub.io/): find, share, and publish data
   - [Solid](https://solid.mit.edu/) ("social linked data"): proposed set of conventions and tools for building decentralized social applications
   - [PURL](https://archive.org/services/purl/): create persistent URLs
+  - [OnToology](http://ontoology.linkeddata.es/): generates documentation, diagrams and evaluation report for ontologies
   - [LODE: Live OWL Documentation Environment](https://github.com/essepuntato/LODE): convert OWL ontologies into html pages
 
 #### vocabularies
