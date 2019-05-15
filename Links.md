@@ -28,8 +28,8 @@
 #### learn
   - [EUCLID](http://www.euclid-project.eu/index.html): EdUcational Curriculum for the usage of LInked Data
   - [Linked Data Patterns](http://patterns.dataincubator.org/book/)
-  - [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/#htoc10)
   - [Linked Data - Connect Distributed Data across the Web](http://linkeddata.org/)
+  - [How to Publish Linked Data on the Web](http://wifo5-03.informatik.uni-mannheim.de/bizer/pub/LinkedDataTutorial/)
   - [Best Practice Recipes for Publishing RDF Vocabularies](https://www.w3.org/TR/swbp-vocab-pub/)
 
 #### multi-purpose
