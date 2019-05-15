@@ -4,14 +4,13 @@
 * [Future considerations](#future-considerations)
 
 ### Database contents
-This mental health database interrelates information about mental health-related
+This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related
   - signs, symptoms, and disorders from the DSM-5, 
   - questions from questionnaires, 
   - cognitive tasks, 
   - behaviors, cognitive domains, measures, and sensors,  
   - projects and technologies, and 
   - relevant references.
-The database is licensed under the terms of the Creative Commons BY license.
 
 ### Goals
 
