@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Inspirations](#inspirations)
-* [subClassOf vs. broader](#subClassOf)
+* [subClassOf vs. broader](#subclassof-vs-broader)
 * [RDF vs. property graphs](#rdf-vs-property-graphs)
 
 ### Inspirations
