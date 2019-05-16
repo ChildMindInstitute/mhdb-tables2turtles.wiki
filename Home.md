@@ -5,11 +5,15 @@
 
 ### Database contents
 This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related
+
+This mental health database interrelates information about mental health-related
   - Signs, symptoms, and disorders from the DSM-5
   - Questions from questionnaires
   - Cognitive tasks
-  - Behaviors, cognitive domains, measures, and sensors  
-  - Projects and technologies 
+  - Behaviors
+  - Cognitive domains
+  - Measures and sensors
+  - Projects and products
   - Relevant references
 
 ### Goals
