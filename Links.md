@@ -184,6 +184,7 @@ _Interactive Fiction_ [Wikipedia](https://en.wikipedia.org/wiki/Interactive_fict
 
 ### Cognitive Atlas
 [Cognitive Atlas](https://www.cognitiveatlas.org/)
+  - [Documentation](https://cogat-python.readthedocs.io/en/latest/)
 
 ### Child Mind Institute's Symptom checker
 [Child Mind Institute's Symptom checker](https://childmind.org/symptomchecker/)
