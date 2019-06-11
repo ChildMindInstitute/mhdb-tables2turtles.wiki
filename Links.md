@@ -44,6 +44,7 @@
   - [Apache Solr](http://lucene.apache.org/solr/): Apache Lucene project's open source NoSQL search platform
 
 #### rdf tools
+  - [JSON-LD validator](https://json-ld.org/playground/)
   - RDF converters: [tarql](https://tarql.github.io/) (csv files [tested 2019-04]), [GraphDB's OntoRefine](http://graphdb.ontotext.com/documentation/free/loading-data-using-ontorefine.html), and [others](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-Tabular-to-RDF-converters)
   - RDF validators: [Validata](https://www.w3.org/2015/03/ShExValidata/) and [Manchester OWL Validator](http://mowl-power.cs.man.ac.uk:8080/validator/validate)
     - [Book on validating RDF](http://book.validatingrdf.com/)
