@@ -6,7 +6,7 @@
 ### Inspirations
 
 #### Atlas of Emotions
-[![https://mfr.osf.io/render?url=https://osf.io/3euxv/?action=download%26mode=render](https://mfr.osf.io/render?url=https://osf.io/3euxv/?action=download%26mode=render)](http://atlasofemotions.org/)
+[![https://binarybottle.com/images/external/atlasofemotions-2019-09-07.png](https://binarybottle.com/images/external/atlasofemotions-2019-09-07.png)](http://atlasofemotions.org/)
 
 #### 16 Personalities
 [![16 Personalities](https://storage.googleapis.com/neris/public/images/logo.svg)](https://www.16personalities.com/)
