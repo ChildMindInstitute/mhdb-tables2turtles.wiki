@@ -7,11 +7,12 @@
 This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related
 
 This mental health database interrelates information about mental health-related
-  - Signs, symptoms, and disorders from the DSM-5
-  - Questions from questionnaires
-  - Cognitive tasks
+  - Articles and practical guides for parents and therapists [Child Mind Institute]
+  - Signs, symptoms, and disorders [DSM-5 and ICD-10]
+  - Questions from questionnaires [used by the Child Mind Institute and healthybrainnetwork.org]
+  - Cognitive domains and tasks [cognitiveatlas.org and elsewhere]
   - Behaviors
-  - Cognitive domains
+  - Groups and roles
   - Measures and sensors
   - Projects and products
   - Relevant references
