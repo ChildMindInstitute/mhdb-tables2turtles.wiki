@@ -9,7 +9,6 @@
   * [rdf online](#rdf-online)
   * [vocabularies](#vocabularies)
   * [ontologies and reasoners](#ontologies-and-reasoners)
-  * [reasoners](#reasoners)
   * [graph analysis](#graph-analysis)
   * [linked data interfaces](#linked-data-interfaces)
   * [linked data bibliography](#linked-data-bibliography)
