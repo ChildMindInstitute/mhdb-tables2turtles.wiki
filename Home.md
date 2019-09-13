@@ -11,7 +11,7 @@ This mental health database interrelates information about mental health-related
   - Behaviors related to mental health
   - Measures and sensors for measuring mental states and behaviors
   - Tasks for measuring cognition [cognitiveatlas.org and elsewhere]
-  - Questions from (primarily mental health) questionnaires [used at the Child Mind Institute]
+  - Questions from (primarily mental health) questionnaires
   - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
   - Projects and products related to mental health
   - Groups involved in the above
