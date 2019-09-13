@@ -4,18 +4,20 @@
 * [Future considerations](#future-considerations)
 
 ### Database contents
-This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related
+This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related:
 
-This mental health database interrelates information about mental health-related
-  - Articles and practical guides for parents and therapists [Child Mind Institute]
-  - Signs, symptoms, and disorders [DSM-5 and ICD-10]
-  - Questions from questionnaires [used at the Child Mind Institute]
-  - Cognitive domains and tasks [cognitiveatlas.org and elsewhere]
-  - Behaviors
-  - Groups and roles
-  - Measures and sensors
-  - Projects and products
+This mental health database interrelates information about mental health-related:
+  - Mental states
+  - Behaviors related to mental health
+  - Measures and sensors for measuring mental states and behaviors
+  - Tasks for measuring cognition [cognitiveatlas.org and elsewhere]
+  - Questions from (primarily mental health) questionnaires [used at the Child Mind Institute]
+  - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
+  - Projects and products related to mental health
+  - Groups involved in the above
   - Relevant references
+    - Scientific articles
+    - Articles and practical guides for parents and therapists [Child Mind Institute]
 
 ### Goals
 
