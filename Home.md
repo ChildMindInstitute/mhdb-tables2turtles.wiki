@@ -5,8 +5,6 @@
 
 ### Database contents
 This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related:
-
-This mental health database interrelates information about mental health-related:
   - Mental states
   - Behaviors related to mental health
   - Measures and sensors for measuring mental states and behaviors
