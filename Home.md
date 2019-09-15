@@ -9,7 +9,7 @@ This mental health database is licensed under the terms of the Creative Commons 
   - Behaviors related to mental health
   - Measures and sensors for measuring mental states and behaviors
   - Tasks for measuring cognition [cognitiveatlas.org and elsewhere]
-  - Questions from (primarily mental health) questionnaires
+  - Questions from mental health questionnaires
   - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
   - Projects and groups related to mental health
   - References
