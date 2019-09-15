@@ -12,7 +12,7 @@ This mental health database is licensed under the terms of the Creative Commons 
   - Questions from (primarily mental health) questionnaires
   - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
   - Projects and groups related to mental health
-  - Relevant references
+  - References
     - Scientific articles
     - Articles and practical guides for parents and therapists [Child Mind Institute]
     - Mental health questionnaires
