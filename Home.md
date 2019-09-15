@@ -13,9 +13,9 @@ This mental health database is licensed under the terms of the Creative Commons 
   - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
   - Projects and groups related to mental health
   - References
-    - Scientific articles
     - Articles and practical guides for parents and therapists [Child Mind Institute]
     - Mental health questionnaires
+    - Scientific articles
     - Licenses
     - Therapies and medications
 
