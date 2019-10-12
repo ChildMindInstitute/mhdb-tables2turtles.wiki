@@ -25,7 +25,7 @@ This mental health database is licensed under the terms of the Creative Commons 
   - Create a repository of thousands of mental health questions from established questionnaires in our database (DONE).
   - Optionally derive a set of questions from signs and symptoms.
   - Rank the most informative questions related to mental health with respect to a representative sample population, such as our [Healthy Brain Network](healthybrainnetwork.org) participants. 
-  - Much as you can build your own personality profile using an online questionnaire, build an [adaptive questionnaire](https://matter.childmind.org/m3q) to generate a personalized mental health profile.
+  - Much as you can build your own personality profile using an online questionnaire, build an adaptive questionnaire to generate a personalized mental health profile.
   - As people fill out the adaptive questionnaire (patients, study participants, or online users), the corresponding norms could be updated, and dynamically generated to represent a population similar to future respondents.
 
 #### 2. Build an online mental health recommendation resource
