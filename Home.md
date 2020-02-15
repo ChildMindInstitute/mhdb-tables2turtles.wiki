@@ -5,19 +5,18 @@
 
 ### Database contents
 This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related:
-  - Mental states
-  - Behaviors related to mental health
-  - Measures and sensors for measuring mental states and behaviors
-  - Tasks for measuring cognition [cognitiveatlas.org and elsewhere]
-  - Questions from mental health questionnaires
-  - Signs, symptoms, and mental disorders [DSM-5 and ICD-10]
-  - Projects and groups related to mental health
-  - References
-    - Articles and practical guides for parents and therapists [Child Mind Institute]
-    - Mental health questionnaires
-    - Scientific articles
-    - Licenses
-    - Therapies and medications
+  - Mental **states** and behaviors
+  - Cognitive **tasks** [cognitiveatlas.org and other sources]
+  - Mental health assessment **questions**
+  - Sensors and **measures** of mental states and behaviors
+  - Mental health **projects** 
+  - Signs, symptoms, and mental **disorders** [DSM-5 and ICD-10]
+  - Mental health **references**
+    - Articles and guides for parents and therapists [Child Mind Institute]
+    - Assessments
+    - Project articles
+    - Treatments
+    - Medications
 
 ### Goals
 
