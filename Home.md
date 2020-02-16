@@ -5,13 +5,12 @@
 
 ### Database contents
 This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about:
-  - Mental **states** and behaviors
-  - Mental health **disorders**, signs, symptoms, and treatments 
-  - Mental health assessment **questions** and questionnaires
-  - Cognitive assessment **tasks**
+  - Mental **states**
+  - Mental health **disorders** 
+  - Mental health **resources**
+  - Mental health **questions**
+  - Cognitive **tasks**
   - Sensors and **measures**
-  - Mental health **projects** 
-  - Mental health **guides** 
 
 ### Goals
 
