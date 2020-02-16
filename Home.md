@@ -8,8 +8,7 @@ This mental health database is licensed under the terms of the Creative Commons 
   - Mental **states**
   - Mental health **disorders** 
   - Mental health **resources**
-  - Mental health **questions**
-  - Cognitive **tasks**
+  - Mental health **assessments**
   - Sensors and **measures**
 
 ### Goals
