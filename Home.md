@@ -4,7 +4,7 @@
 * [Future considerations](#future-considerations)
 
 ### Database contents
-This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about mental health-related:
+This mental health database is licensed under the terms of the Creative Commons BY license, and interrelates information about:
   - Mental **states** and behaviors
   - Mental health **disorders**
   - Mental health assessment **questions**
